@@ -168,13 +168,15 @@ jQuery(document).ready(function($) {
 	    margin: 0,
 	    smartSpeed: 1000,
 	    autoplay: true,
-	    pauseOnHover: true,
+	    autoplayTimeout: 3500,
+	    autoplayHoverPause: false,
 	    onDragged: function(event) {
-	    	console.log('event : ',event.relatedTarget['_drag']['direction'])
-	    	if ( event.relatedTarget['_drag']['direction'] == 'left') {
-	    		$('.owl-1').trigger('next.owl.carousel');
-	    	} else {
-	    		$('.owl-1').trigger('prev.owl.carousel');
+	    	if (event && event.relatedTarget && event.relatedTarget['_drag'] && event.relatedTarget['_drag']['direction']) {
+	    		if ( event.relatedTarget['_drag']['direction'] == 'left') {
+	    			$('.owl-1').trigger('next.owl.carousel');
+	    		} else {
+	    			$('.owl-1').trigger('prev.owl.carousel');
+	    		}
 	    	}
 	    }
 	  });
@@ -188,19 +190,24 @@ jQuery(document).ready(function($) {
 			smartSpeed: 1500,
 			dots: true,
 	    autoplay: true,
-	    pauseOnHover: false,
+	    autoplayTimeout: 3500,
+	    autoplayHoverPause: false,
+	    autoplaySpeed: 1500,
 	    onDragged: function(event) {
-	    	console.log('event : ',event.relatedTarget['_drag']['direction'])
-	    	if ( event.relatedTarget['_drag']['direction'] == 'left') {
-	    		$('.slide-one-item-alt-text').trigger('next.owl.carousel');
-	    	} else {
-	    		$('.slide-one-item-alt-text').trigger('prev.owl.carousel');
+	    	if (event && event.relatedTarget && event.relatedTarget['_drag'] && event.relatedTarget['_drag']['direction']) {
+	    		if ( event.relatedTarget['_drag']['direction'] == 'left') {
+	    			$('.slide-one-item-alt-text').trigger('next.owl.carousel');
+	    		} else {
+	    			$('.slide-one-item-alt-text').trigger('prev.owl.carousel');
+	    		}
 	    	}
 	    }
 		})
 
 		$( '.owl-dot' ).on( 'click', function() {
-		  console.log(owl2.trigger('to.owl.carousel', $(this).index()));
+		  if (owl2 && typeof owl2.trigger === 'function') {
+		    owl2.trigger('to.owl.carousel', $(this).index());
+		  }
 		})
 
 
@@ -214,7 +221,8 @@ jQuery(document).ready(function($) {
 			margin: 0,
 			smartSpeed: 1500,
 	    autoplay: true,
-	    pauseOnHover: false
+	    autoplayTimeout: 3500,
+	    autoplayHoverPause: false
 		});
 		$('.owl-3').owlCarousel({
 			animateOut: 'fadeOut',
@@ -224,7 +232,8 @@ jQuery(document).ready(function($) {
 			margin: 0,
 			smartSpeed: 1500,
 	    autoplay: true,
-	    pauseOnHover: false
+	    autoplayTimeout: 3500,
+	    autoplayHoverPause: false
 		})
 
 		$('.slide-one-item').owlCarousel({
@@ -235,7 +244,8 @@ jQuery(document).ready(function($) {
 	    margin: 0,
 	    smartSpeed: 1500,
 	    autoplay: true,
-	    pauseOnHover: false,
+	    autoplayTimeout: 3500,
+	    autoplayHoverPause: false,
 	    dots: true,
 	    nav: false,
 	    navText: ['<span class="icon-keyboard_arrow_left">', '<span class="icon-keyboard_arrow_right">']

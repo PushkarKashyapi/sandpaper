@@ -6,258 +6,283 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
 
-     <link rel="shortcut icon" type="image/x-icon" href="/harbor-master/images/favicon.ico">
-    <link href="https://fonts.googleapis.com/css?family=Playfair+Display:400,700i,900|Roboto&display=swap" rel="stylesheet">
+  <link rel="shortcut icon" type="image/x-icon" href="/harbor-master/images/favicon.ico">
+  <link href="https://fonts.googleapis.com/css?family=Playfair+Display:400,700i,900|Roboto&display=swap"
+    rel="stylesheet">
 
-    <link rel="stylesheet" href="fonts/icomoon/style.css">
+  <link rel="stylesheet" href="fonts/icomoon/style.css">
 
-    <link rel="stylesheet" href="css/bootstrap.min.css">
-    <link rel="stylesheet" href="css/animate.min.css">
-    <link rel="stylesheet" href="css/jquery.fancybox.min.css">
-    <link rel="stylesheet" href="css/owl.carousel.min.css">
-    <link rel="stylesheet" href="css/owl.theme.default.min.css">
-    <link rel="stylesheet" href="fonts/flaticon/font/flaticon.css">
-    <link rel="stylesheet" href="css/aos.css">
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/animate.min.css">
+  <link rel="stylesheet" href="css/jquery.fancybox.min.css">
+  <link rel="stylesheet" href="css/owl.carousel.min.css">
+  <link rel="stylesheet" href="css/owl.theme.default.min.css">
+  <link rel="stylesheet" href="fonts/flaticon/font/flaticon.css">
+  <link rel="stylesheet" href="css/aos.css">
 
-    <!-- MAIN CSS -->
-    <link rel="stylesheet" href="css/style.css">
+  <!-- MAIN CSS -->
+  <link rel="stylesheet" href="css/style.css">
 
-  </head>
+</head>
 
-  <body  data-spy="scroll" data-target=".site-navbar-target" data-offset="300">
+<body data-spy="scroll" data-target=".site-navbar-target" data-offset="300">
 
-    <!-- PRELOADER START -->
-<div id="preloader-active">
-  <div class="preloader-container">
+  <!-- PRELOADER START -->
+  <div id="preloader-active">
+    <div class="preloader-container">
 
-    <!-- LOGO -->
-    <img src="/harbor-master/images/logo_screen.png"
-         alt="Sand N Paper Logo"
-         class="preloader-logo">
+      <!-- LOGO -->
+      <img src="/harbor-master/images/logo_screen.png" alt="Sand N Paper Logo" class="preloader-logo">
 
-    <!-- LOADING BAR -->
-    <div class="loader-track">
-      <div class="loader-progress"></div>
+      <!-- LOADING BAR -->
+      <div class="loader-track">
+        <div class="loader-progress"></div>
 
-      <!-- SNAIL -->
-      <div class="loader-snail">🐌</div>
+        <!-- SNAIL -->
+        <div class="loader-snail">🐌</div>
+      </div>
+
+      <!-- TAGLINE -->
+      <p class="preloader-text">Designing with Precision</p>
+
     </div>
-
-    <!-- TAGLINE -->
-    <p class="preloader-text">Designing with Precision</p>
-
   </div>
-</div>
 
-<style>
-/* =========================
+  <style>
+    /* =========================
    PRELOADER BASE
 ========================= */
-#preloader-active {
-  position: fixed;
-  inset: 0;
-  background: #f6f5f5;
-  z-index: 99999;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
+    #preloader-active {
+      position: fixed;
+      inset: 0;
+      background: #f6f5f5;
+      z-index: 99999;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
 
-/* Container */
-.preloader-container {
-  text-align: center;
-  display: flex;
-  flex-direction: column;
-  gap: 30px;            /* more breathing space */
-  align-items: center;
-}
+    /* Container */
+    .preloader-container {
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      gap: 30px;
+      /* more breathing space */
+      align-items: center;
+    }
 
-/* =========================
+    /* =========================
    LOGO (slightly smaller)
 ========================= */
-.preloader-logo {
-  width: 105px;         /* reduced from 130 */
-  animation: logoPulse 1.8s ease-in-out infinite;
-}
+    .preloader-logo {
+      width: 105px;
+      /* reduced from 130 */
+      animation: logoPulse 1.8s ease-in-out infinite;
+    }
 
-/* =========================
+    /* =========================
    LOADING BAR
 ========================= */
-.loader-track {
-  position: relative;
-  width: 340px;
-  height: 7px;
-  background: rgba(62, 100, 255, 0.15);
-  border-radius: 8px;
-  overflow: hidden;
-}
+    .loader-track {
+      position: relative;
+      width: 340px;
+      height: 7px;
+      background: rgba(62, 100, 255, 0.15);
+      border-radius: 8px;
+      overflow: hidden;
+    }
 
-/* Progress fill */
-.loader-progress {
-  position: absolute;
-  height: 100%;
-  width: 0%;
-  background: #3e64ff;
-  border-radius: 8px;
-  animation: loadBar 3s ease-in-out forwards;
-}
+    /* Progress fill */
+    .loader-progress {
+      position: absolute;
+      height: 100%;
+      width: 0%;
+      background: #3e64ff;
+      border-radius: 8px;
+      animation: loadBar 3s ease-in-out forwards;
+    }
 
-/* =========================
+    /* =========================
    SNAIL (bigger & clean)
 ========================= */
-.loader-snail {
-  position: absolute;
-  top: -34px;          /* lifted higher so no squeeze */
-  left: 0;
-  font-size: 30px;     /* increased size */
-  line-height: 1;
-  animation: snailMove 3s ease-in-out forwards;
-}
+    .loader-snail {
+      position: absolute;
+      top: -34px;
+      /* lifted higher so no squeeze */
+      left: 0;
+      font-size: 30px;
+      /* increased size */
+      line-height: 1;
+      animation: snailMove 3s ease-in-out forwards;
+    }
 
-/* =========================
+    /* =========================
    TEXT
 ========================= */
-.preloader-text {
-  font-size: 12px;
-  letter-spacing: 0.22em;
-  text-transform: uppercase;
-  color: #555;
-  animation: fadeText 1.6s ease-in-out infinite;
-}
+    .preloader-text {
+      font-size: 12px;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: #555;
+      animation: fadeText 1.6s ease-in-out infinite;
+    }
 
-/* =========================
+    /* =========================
    ANIMATIONS
 ========================= */
-@keyframes loadBar {
-  from { width: 0%; }
-  to { width: 100%; }
-}
+    @keyframes loadBar {
+      from {
+        width: 0%;
+      }
 
-@keyframes snailMove {
-  from { left: 0%; }
-  to { left: calc(100% - 30px); } /* matches snail size */
-}
+      to {
+        width: 100%;
+      }
+    }
 
-@keyframes logoPulse {
-  0%,100% { transform: scale(1); }
-  50% { transform: scale(1.05); }
-}
+    @keyframes snailMove {
+      from {
+        left: 0%;
+      }
 
-@keyframes fadeText {
-  0%,100% { opacity: 0.4; }
-  50% { opacity: 1; }
-}
+      to {
+        left: calc(100% - 30px);
+      }
 
-/* =========================
+      /* matches snail size */
+    }
+
+    @keyframes logoPulse {
+
+      0%,
+      100% {
+        transform: scale(1);
+      }
+
+      50% {
+        transform: scale(1.05);
+      }
+    }
+
+    @keyframes fadeText {
+
+      0%,
+      100% {
+        opacity: 0.4;
+      }
+
+      50% {
+        opacity: 1;
+      }
+    }
+
+    /* =========================
    EXIT EFFECT
 ========================= */
-#preloader-active.hide {
-  opacity: 0;
-  visibility: hidden;
-  transition: opacity 0.7s ease;
-}
-</style>
+    #preloader-active.hide {
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity 0.7s ease;
+    }
+  </style>
 
-<script>
-/* =========================
-   FORCE 3s PRELOADER
-========================= */
-window.addEventListener("load", function () {
-  const preloader = document.getElementById("preloader-active");
+  <script>
+    /* =========================
+       FORCE 3s PRELOADER
+    ========================= */
+    window.addEventListener("load", function () {
+      const preloader = document.getElementById("preloader-active");
 
-  setTimeout(() => {
-    preloader.classList.add("hide");
+      setTimeout(() => {
+        preloader.classList.add("hide");
 
-    setTimeout(() => {
-      preloader.style.display = "none";
-    }, 700);
+        setTimeout(() => {
+          preloader.style.display = "none";
+        }, 700);
 
-  }, 1500);
-});
-</script>
-<!-- PRELOADER END -->
+      }, 1500);
+    });
+  </script>
+  <!-- PRELOADER END -->
 
-    <div class="site-wrap" id="home-section">
+  <div class="site-wrap" id="home-section">
 
-      <div class="site-mobile-menu site-navbar-target">
-        <div class="site-mobile-menu-header">
-          <div class="site-mobile-menu-close mt-3">
-            <span class="icon-close2 js-menu-toggle"></span>
-          </div>
+    <div class="site-mobile-menu site-navbar-target">
+      <div class="site-mobile-menu-header">
+        <div class="site-mobile-menu-close mt-3">
+          <span class="icon-close2 js-menu-toggle"></span>
         </div>
-        <div class="site-mobile-menu-body"></div>
+      </div>
+      <div class="site-mobile-menu-body"></div>
+    </div>
+
+
+
+    <header class="site-navbar site-navbar-target bg-white" role="banner">
+
+      <div class="container">
+        <div class="row align-items-center position-relative">
+
+          <div class="col-lg-4">
+            <nav class="site-navigation text-right ml-auto " role="navigation">
+              <ul class="site-menu main-menu js-clone-nav ml-auto d-none d-lg-block">
+                <li class="active"><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="work.html" class="nav-link">Work</a></li>
+                <li><a href="what-we-do.html" class="nav-link">Services</a></li>
+              </ul>
+            </nav>
+          </div>
+          <div class="col-lg-4 text-center">
+            <div class="site-logo">
+              <a href="index.html">Sand N Paper</a>
+            </div>
+
+
+            <div class="ml-auto toggle-button d-inline-block d-lg-none"><a href="#"
+                class="site-menu-toggle py-5 js-menu-toggle text-white"><span
+                  class="icon-menu h3 text-primary"></span></a></div>
+          </div>
+          <div class="col-lg-4">
+            <nav class="site-navigation text-left mr-auto " role="navigation">
+              <ul class="site-menu main-menu js-clone-nav ml-auto d-none d-lg-block">
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="gallery.html" class="nav-link">Projects</a></li>
+                <li><a href="https://form.jotform.com/253622293999472" class="nav-link">Contact</a></li>
+              </ul>
+            </nav>
+          </div>
+
+
+        </div>
       </div>
 
-
-
-      <header class="site-navbar site-navbar-target bg-white" role="banner">
-
-        <div class="container">
-          <div class="row align-items-center position-relative">
-
-            <div class="col-lg-4">
-              <nav class="site-navigation text-right ml-auto " role="navigation">
-                <ul class="site-menu main-menu js-clone-nav ml-auto d-none d-lg-block">
-                  <li class="active"><a href="index.html" class="nav-link">Home</a></li>
-                  <li><a href="work.html" class="nav-link">Work</a></li>
-                  <li><a href="what-we-do.html" class="nav-link">Services</a></li>
-                </ul>
-              </nav>
-            </div>
-            <div class="col-lg-4 text-center">
-              <div class="site-logo">
-                <a href="index.html">Sand N Paper</a>
-              </div>
-
-
-              <div class="ml-auto toggle-button d-inline-block d-lg-none"><a href="#" class="site-menu-toggle py-5 js-menu-toggle text-white"><span class="icon-menu h3 text-primary"></span></a></div>
-            </div>
-            <div class="col-lg-4">
-              <nav class="site-navigation text-left mr-auto " role="navigation">
-                <ul class="site-menu main-menu js-clone-nav ml-auto d-none d-lg-block">
-                  <li><a href="about.html" class="nav-link">About</a></li>
-                  <li><a href="gallery.html" class="nav-link">Projects</a></li>
-                  <li><a href="https://form.jotform.com/253622293999472" class="nav-link">Contact</a></li>
-                </ul>
-              </nav>
-            </div>
-            
-
-          </div>
-        </div>
-
-      </header>
+    </header>
 
 
 
 
-    <div class="owl-carousel-wrapper">
+    <div class="hero-video-wrapper">
 
-      
+      <video autoplay loop muted playsinline poster="images/hero_1.jpg" class="hero-video-bg">
+        <source src="images/architecture2.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+      </video>
+      <div class="hero-video-overlay"></div>
 
       <div class="box-92819 shadow-lg">
-        
 
-          <div>
-            <h1 class=" mb-3 text-black">Architecture Design</h1>
-            <p>Sand N Paper delivers end-to-end architectural solutions design, interiors, exteriors, approvals, 3D elevations, supervision, and boundary development.</p>
-            <p class="mb-0 mt-4"><a href="https://form.jotform.com/253622293999472" class="btn btn-primary">Get In Touch</a></p>
-          </div>
+        <div>
+          <h1 class="mb-3 text-black">Architecture Design</h1>
+          <p>Sand N Paper delivers end-to-end architectural solutions design, interiors, exteriors, approvals, 3D
+            elevations, supervision, and boundary development.</p>
+          <p class="mb-0 mt-4"><a href="https://form.jotform.com/253622293999472" class="btn btn-primary">Get In
+              Touch</a></p>
+        </div>
 
-          
-
-        
       </div>
 
-
-
-      <div class="owl-carousel owl-1 ">
-        <div class="ftco-cover-1" style="background-image: url('images/hero_1.jpg');"></div>
-        <div class="ftco-cover-1" style="background-image: url('images/hero_2.jpg');"></div>
-        <div class="ftco-cover-1" style="background-image: url('images/hero_3.jpg');"></div>
-        
-      </div>
-    </div>  
+    </div>
 
     <div class="site-section">
       <div class="container">
@@ -270,671 +295,677 @@ window.addEventListener("load", function () {
           </div>
         </div>
 
-       <div class="row">
-
-  <div class="col-lg-6">
-    <div class="media-02819 fade-up">
-      <a href="work.html" class="img-link">
-        <img src="images/architecture.png" alt="Image" class="img-fluid">
-      </a>
-      <h3><a href="#">Creative Architecture Design</a></h3>
-    </div>
-  </div>
-
-  <div class="col-lg-6">
-    <div class="media-02819 fade-up">
-      <a href="work.html" class="img-link">
-        <img src="images/img_2.jpg" alt="Image" class="img-fluid">
-      </a>
-      <h3><a href="#">Interior & Exterior Design</a></h3>
-    </div>
-  </div>
-
-  <div class="col-lg-6">
-    <div class="media-02819 fade-up">
-      <a href="work.html" class="img-link">
-        <img src="images/realmap.png" alt="Image" class="img-fluid">
-      </a>
-      <h3><a href="#">Map Approvals</a></h3>
-    </div>
-  </div>
-
-  <div class="col-lg-6">
-    <div class="media-02819 fade-up">
-      <a href="work.html" class="img-link">
-        <img src="images/eleation.png" alt="Image" class="img-fluid">
-      </a>
-      <h3><a href="#">3D Elevations</a></h3>
-    </div>
-  </div>
-
-</div>
-
-<!-- INLINE CSS -->
-<style>
-.fade-up {
-  opacity: 0;
-  transform: translateY(35px);
-  transition: opacity 0.9s ease, transform 0.9s ease;
-}
-
-.fade-up.active {
-  opacity: 1;
-  transform: translateY(0);
-}
-</style>
-
-<!-- INLINE JS -->
-<script>
-document.addEventListener("DOMContentLoaded", function () {
-  const elements = document.querySelectorAll(".fade-up");
-
-  const observer = new IntersectionObserver(
-    (entries, obs) => {
-      entries.forEach((entry, index) => {
-        if (entry.isIntersecting) {
-          setTimeout(() => {
-            entry.target.classList.add("active");
-          }, index * 120); // subtle premium stagger
-          obs.unobserve(entry.target);
-        }
-      });
-    },
-    { threshold: 0.25 }
-  );
-
-  elements.forEach(el => observer.observe(el));
-});
-</script>
-
-
-        </div>
-      </div>
-    </div>
-
-
-    <div class="site-section bg-primary">
-      <div class="container">
-        <div class="row mb-5 align-items-center">
-          <div class="col-md-7">
-            <h2 class="heading-39291 text-white mb-3">What We Do</h2>
-            <p class="text-white">We provide architectural solutions, interior & exterior design, 3D elevations, map approvals, boundary development, and site supervision.</p>
-          </div>
-        </div>
         <div class="row">
-          
-          <div class="col-md-6 mb-4 col-lg-4" data-aos="fade-up" data-aos-delay="100">
-            <div class="service-29193 text-center">
-              <span class="img-wrap mb-5">
-                <img src="fonts/flaticon/svg/002-kitchen.svg" alt="Image" class="img-fluid">
-              </span>
-              <h3 class="mb-4"><a href="what-we-do.html">Architectural Design</a></h3>
-              <p>Planning, design, detailing, and execution define great architecture.</p>
-            </div>
-          </div>
-          <div class="col-md-6 mb-4 col-lg-4" data-aos="fade-up" data-aos-delay="200">
-            <div class="service-29193 text-center">
-              <span class="img-wrap mb-5">
-                <img src="fonts/flaticon/svg/003-lamp.svg" alt="Image" class="img-fluid">
-              </span>
-              <h3 class="mb-4"><a href="what-we-do.html">Interior</a></h3>
-              <p>Space planning, aesthetics, functionality, and comfort define great interiors.</p>
+
+          <div class="col-lg-6">
+            <div class="media-02819 fade-up">
+              <a href="work.html" class="img-link">
+                <img src="images/architecture.png" alt="Image" class="img-fluid">
+              </a>
+              <h3><a href="#">Creative Architecture Design</a></h3>
             </div>
           </div>
 
-          <div class="col-md-6 mb-4 col-lg-4" data-aos="fade-up" data-aos-delay="">
-            <div class="service-29193 text-center">
-              <span class="img-wrap mb-5">
-                <img src="fonts/flaticon/svg/001-stairs.svg" alt="Image" class="img-fluid">
-              </span>
-              <h3 class="mb-4"><a href="what-we-do.html">Exterior</a></h3>
-              <p>Façade design, materials, proportion, and visual impact define great exteriors.</p>
+          <div class="col-lg-6">
+            <div class="media-02819 fade-up">
+              <a href="work.html" class="img-link">
+                <img src="images/img_2.jpg" alt="Image" class="img-fluid">
+              </a>
+              <h3><a href="#">Interior & Exterior Design</a></h3>
             </div>
           </div>
 
-          <div class="col-md-6 mb-4 col-lg-4" data-aos="fade-up" data-aos-delay="">
-            <div class="service-29193 text-center">
-              <span class="img-wrap mb-5">
-                <img src="fonts/flaticon/svg/004-blueprint.svg" alt="Image" class="img-fluid">
-              </span>
-              <h3 class="mb-4"><a href="what-we-do.html">Boundry Development</a></h3>
-              <p>Secure, durable, and well-integrated boundary solutions.</p>
+          <div class="col-lg-6">
+            <div class="media-02819 fade-up">
+              <a href="work.html" class="img-link">
+                <img src="images/realmap.png" alt="Image" class="img-fluid">
+              </a>
+              <h3><a href="#">Map Approvals</a></h3>
             </div>
           </div>
-          <div class="col-md-6 mb-4 col-lg-4" data-aos="fade-up" data-aos-delay="200">
-            <div class="service-29193 text-center">
-              <span class="img-wrap mb-5">
-                <img src="fonts/flaticon/svg/006-pantone.svg" alt="Image" class="img-fluid">
-              </span>
-              <h3 class="mb-4"><a href="what-we-do.html">Map Approvals</a></h3>
-              <p>Accurate map approvals with full regulatory compliance.</p>
+
+          <div class="col-lg-6">
+            <div class="media-02819 fade-up">
+              <a href="work.html" class="img-link">
+                <img src="images/eleation.png" alt="Image" class="img-fluid">
+              </a>
+              <h3><a href="#">3D Elevations</a></h3>
             </div>
           </div>
-          <div class="col-md-6 mb-4 col-lg-4" data-aos="fade-up" data-aos-delay="100">
-            <div class="service-29193 text-center">
-              <span class="img-wrap mb-5">
-                <img src="fonts/flaticon/svg/005-dinning-table.svg" alt="Image" class="img-fluid">
-              </span>
-              <h3 class="mb-4"><a href="what-we-do.html">3D elevation</a></h3>
-              <p>Realistic 3D elevations for clear and impactful visualization.</p>
-            </div>
-          </div>
-          
-        </div>
-      </div>
-    </div>
-
-    
-   <div class="site-section section-4 ease-section">
-  <div class="container">
-
-    <div class="row justify-content-center text-center">
-      <div class="col-md-7 ease-item">
-        <div class="slide-one-item owl-carousel">
-          
-          <blockquote class="testimonial-1">
-            <span class="quote quote-icon-wrap">
-              <span class="icon-format_quote"></span>
-            </span>
-            <p>Despite being a new company, Sand N Paper provided excellent service and exceeded our expectations.</p>
-            <cite>
-              <span class="text-black">Pushkar Kashyapi</span> —
-              <span class="text-muted">CEO and Co-Founder</span>
-            </cite>
-          </blockquote>
-
-          <blockquote class="testimonial-1">
-            <span class="quote quote-icon-wrap">
-              <span class="icon-format_quote"></span>
-            </span>
-            <p>We were pleasantly surprised by the quality and commitment Sand N Paper showed, especially for a new company.</p>
-            <cite>
-              <span class="text-black">Harsh Raj</span> —
-              <span class="text-muted">CEO and Co-Founder</span>
-            </cite>
-          </blockquote>
-
-          <blockquote class="testimonial-1">
-            <span class="quote quote-icon-wrap">
-              <span class="icon-format_quote"></span>
-            </span>
-            <p>From planning to execution, Sand N Paper delivered a smooth and impressive experience, exceeding what we expected from a new firm.</p>
-            <cite>
-              <span class="text-black">Abhinandan</span> —
-              <span class="text-muted">CEO and Co-Founder</span>
-            </cite>
-          </blockquote>
 
         </div>
+
+        <!-- INLINE CSS -->
+        <style>
+          .fade-up {
+            opacity: 0;
+            transform: translateY(35px);
+            transition: opacity 0.9s ease, transform 0.9s ease;
+          }
+
+          .fade-up.active {
+            opacity: 1;
+            transform: translateY(0);
+          }
+        </style>
+
+        <!-- INLINE JS -->
+        <script>
+          document.addEventListener("DOMContentLoaded", function () {
+            const elements = document.querySelectorAll(".fade-up");
+
+            const observer = new IntersectionObserver(
+              (entries, obs) => {
+                entries.forEach((entry, index) => {
+                  if (entry.isIntersecting) {
+                    setTimeout(() => {
+                      entry.target.classList.add("active");
+                    }, index * 120); // subtle premium stagger
+                    obs.unobserve(entry.target);
+                  }
+                });
+              },
+              { threshold: 0.25 }
+            );
+
+            elements.forEach(el => observer.observe(el));
+          });
+        </script>
+
+
       </div>
     </div>
-
   </div>
-</div>
 
-<!-- INLINE CSS -->
-<style>
-/* Ease-in initial state */
-.ease-item {
-  opacity: 0;
-  transform: translateY(30px);
-  transition: opacity 0.9s ease-in, transform 0.9s ease-in;
-}
 
-/* Active state */
-.ease-item.active {
-  opacity: 1;
-  transform: translateY(0);
-}
-</style>
+  <div class="site-section bg-primary">
+    <div class="container">
+      <div class="row mb-5 align-items-center">
+        <div class="col-md-7">
+          <h2 class="heading-39291 text-white mb-3">What We Do</h2>
+          <p class="text-white">We provide architectural solutions, interior & exterior design, 3D elevations, map
+            approvals, boundary development, and site supervision.</p>
+        </div>
+      </div>
+      <div class="row">
 
-<!-- INLINE JS -->
-<script>
-document.addEventListener("DOMContentLoaded", function () {
-  const easeItems = document.querySelectorAll(".ease-item");
+        <div class="col-md-6 mb-4 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+          <div class="service-29193 text-center">
+            <span class="img-wrap mb-5">
+              <img src="fonts/flaticon/svg/002-kitchen.svg" alt="Image" class="img-fluid">
+            </span>
+            <h3 class="mb-4"><a href="what-we-do.html">Architectural Design</a></h3>
+            <p>Planning, design, detailing, and execution define great architecture.</p>
+          </div>
+        </div>
+        <div class="col-md-6 mb-4 col-lg-4" data-aos="fade-up" data-aos-delay="200">
+          <div class="service-29193 text-center">
+            <span class="img-wrap mb-5">
+              <img src="fonts/flaticon/svg/003-lamp.svg" alt="Image" class="img-fluid">
+            </span>
+            <h3 class="mb-4"><a href="what-we-do.html">Interior</a></h3>
+            <p>Space planning, aesthetics, functionality, and comfort define great interiors.</p>
+          </div>
+        </div>
 
-  const observer = new IntersectionObserver(
-    entries => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add("active");
-          observer.unobserve(entry.target);
+        <div class="col-md-6 mb-4 col-lg-4" data-aos="fade-up" data-aos-delay="">
+          <div class="service-29193 text-center">
+            <span class="img-wrap mb-5">
+              <img src="fonts/flaticon/svg/001-stairs.svg" alt="Image" class="img-fluid">
+            </span>
+            <h3 class="mb-4"><a href="what-we-do.html">Exterior</a></h3>
+            <p>Façade design, materials, proportion, and visual impact define great exteriors.</p>
+          </div>
+        </div>
+
+        <div class="col-md-6 mb-4 col-lg-4" data-aos="fade-up" data-aos-delay="">
+          <div class="service-29193 text-center">
+            <span class="img-wrap mb-5">
+              <img src="fonts/flaticon/svg/004-blueprint.svg" alt="Image" class="img-fluid">
+            </span>
+            <h3 class="mb-4"><a href="what-we-do.html">Boundry Development</a></h3>
+            <p>Secure, durable, and well-integrated boundary solutions.</p>
+          </div>
+        </div>
+        <div class="col-md-6 mb-4 col-lg-4" data-aos="fade-up" data-aos-delay="200">
+          <div class="service-29193 text-center">
+            <span class="img-wrap mb-5">
+              <img src="fonts/flaticon/svg/006-pantone.svg" alt="Image" class="img-fluid">
+            </span>
+            <h3 class="mb-4"><a href="what-we-do.html">Map Approvals</a></h3>
+            <p>Accurate map approvals with full regulatory compliance.</p>
+          </div>
+        </div>
+        <div class="col-md-6 mb-4 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+          <div class="service-29193 text-center">
+            <span class="img-wrap mb-5">
+              <img src="fonts/flaticon/svg/005-dinning-table.svg" alt="Image" class="img-fluid">
+            </span>
+            <h3 class="mb-4"><a href="what-we-do.html">3D elevation</a></h3>
+            <p>Realistic 3D elevations for clear and impactful visualization.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+
+  <div class="site-section section-4 ease-section">
+    <div class="container">
+
+      <div class="row justify-content-center text-center">
+        <div class="col-md-7 ease-item">
+          <div class="slide-one-item owl-carousel">
+
+            <blockquote class="testimonial-1">
+              <span class="quote quote-icon-wrap">
+                <span class="icon-format_quote"></span>
+              </span>
+              <p>Despite being a new company, Sand N Paper provided excellent service and exceeded our expectations.</p>
+              <cite>
+                <span class="text-black">Pushkar Kashyapi</span> —
+                <span class="text-muted">CEO and Co-Founder</span>
+              </cite>
+            </blockquote>
+
+            <blockquote class="testimonial-1">
+              <span class="quote quote-icon-wrap">
+                <span class="icon-format_quote"></span>
+              </span>
+              <p>We were pleasantly surprised by the quality and commitment Sand N Paper showed, especially for a new
+                company.</p>
+              <cite>
+                <span class="text-black">Harsh Raj</span> —
+                <span class="text-muted">CEO and Co-Founder</span>
+              </cite>
+            </blockquote>
+
+            <blockquote class="testimonial-1">
+              <span class="quote quote-icon-wrap">
+                <span class="icon-format_quote"></span>
+              </span>
+              <p>From planning to execution, Sand N Paper delivered a smooth and impressive experience, exceeding what
+                we expected from a new firm.</p>
+              <cite>
+                <span class="text-black">Abhinandan</span> —
+                <span class="text-muted">CEO and Co-Founder</span>
+              </cite>
+            </blockquote>
+
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- INLINE CSS -->
+  <style>
+    /* Ease-in initial state */
+    .ease-item {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: opacity 0.9s ease-in, transform 0.9s ease-in;
+    }
+
+    /* Active state */
+    .ease-item.active {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  </style>
+
+  <!-- INLINE JS -->
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      const easeItems = document.querySelectorAll(".ease-item");
+
+      const observer = new IntersectionObserver(
+        entries => {
+          entries.forEach(entry => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("active");
+              observer.unobserve(entry.target);
+            }
+          });
+        },
+        { threshold: 0.25 }
+      );
+
+      easeItems.forEach(item => observer.observe(item));
+    });
+  </script>
+
+
+
+
+
+  <!-- FOOTER START -->
+  <footer class="site-footer footer-bg" style="background:#f2f2f2; padding-top:70px;">
+
+    <style>
+      /* Ease-in animation */
+      .footer-ease {
+        opacity: 0;
+        transform: translateY(25px);
+        transition: opacity 0.8s ease-in, transform 0.8s ease-in;
+      }
+
+      .footer-ease.active {
+        opacity: 1;
+        transform: translateY(0);
+      }
+
+      /* Map button */
+      .map-box {
+        display: inline-block;
+        margin-top: 8px;
+
+
+        color: #000;
+        /* text always black */
+        font-size: 13px;
+        border-radius: 4px;
+        text-decoration: none;
+        background: transparent;
+        transition: background 0.3s ease, border-color 0.3s ease;
+      }
+
+
+
+      /* Light footer text tuning */
+      .site-footer p,
+      .site-footer span,
+      .site-footer h4,
+      .site-footer a {
+        color: #333;
+      }
+
+      .site-footer .footer-social a {
+        color: #333;
+      }
+
+      .site-footer .footer-social a:hover {
+        color: #d32f2f;
+      }
+
+      /* Instagram grid – light & professional */
+      .insta-light-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 12px;
+        background: transparent;
+        /* matches footer */
+      }
+
+      .insta-light-grid a {
+        display: block;
+        border-radius: 6px;
+        overflow: hidden;
+      }
+
+      .insta-light-grid img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: transform 0.35s ease, box-shadow 0.35s ease;
+        border-radius: 6px;
+      }
+
+      /* Subtle hover (premium, not flashy) */
+      .insta-light-grid a:hover img {
+        transform: scale(1.05);
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+      }
+
+      /* Mobile optimization */
+      @media (max-width: 576px) {
+        .insta-light-grid {
+          gap: 10px;
         }
-      });
-    },
-    { threshold: 0.25 }
-  );
+      }
 
-  easeItems.forEach(item => observer.observe(item));
-});
-</script>
-
-    
-
-    
-    
-    <!-- FOOTER START -->
-<footer class="site-footer footer-bg" style="background:#f2f2f2; padding-top:70px;">
-
-<style>
-/* Ease-in animation */
-.footer-ease {
-  opacity: 0;
-  transform: translateY(25px);
-  transition: opacity 0.8s ease-in, transform 0.8s ease-in;
-}
-.footer-ease.active {
-  opacity: 1;
-  transform: translateY(0);
-}
-
-/* Map button */
-.map-box {
-  display: inline-block;
-  margin-top: 8px;
-  
-  
-  color: #000;                 /* text always black */
-  font-size: 13px;
-  border-radius: 4px;
-  text-decoration: none;
-  background: transparent;
-  transition: background 0.3s ease, border-color 0.3s ease;
-}
-
-
-
-/* Light footer text tuning */
-.site-footer p,
-.site-footer span,
-.site-footer h4,
-.site-footer a {
-  color:#333;
-}
-
-.site-footer .footer-social a {
-  color:#333;
-}
-
-.site-footer .footer-social a:hover {
-  color:#d32f2f;
-}
-
-/* Instagram grid – light & professional */
-.insta-light-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 12px;
-  background: transparent;          /* matches footer */
-}
-
-.insta-light-grid a {
-  display: block;
-  border-radius: 6px;
-  overflow: hidden;
-}
-
-.insta-light-grid img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  transition: transform 0.35s ease, box-shadow 0.35s ease;
-  border-radius: 6px;
-}
-
-/* Subtle hover (premium, not flashy) */
-.insta-light-grid a:hover img {
-  transform: scale(1.05);
-  box-shadow: 0 8px 20px rgba(0,0,0,0.12);
-}
-
-/* Mobile optimization */
-@media (max-width: 576px) {
-  .insta-light-grid {
-    gap: 10px;
-  }
-}
-/* =========================
+      /* =========================
    PREMIUM FOOTER SPACING
 ========================= */
 
-/* Overall footer padding */
-.site-footer {
-  padding-top: 80px;
-  padding-bottom: 40px;
-}
+      /* Overall footer padding */
+      .site-footer {
+        padding-top: 80px;
+        padding-bottom: 40px;
+      }
 
-/* Space between footer columns */
-.footer-top .row > div {
-  margin-bottom: 50px;
-}
+      /* Space between footer columns */
+      .footer-top .row>div {
+        margin-bottom: 50px;
+      }
 
-/* Individual footer blocks spacing */
-.single-footer-caption {
-  padding-right: 10px;
-}
+      /* Individual footer blocks spacing */
+      .single-footer-caption {
+        padding-right: 10px;
+      }
 
-/* Logo spacing */
-.footer-logo {
-  margin-bottom: 18px;
-}
+      /* Logo spacing */
+      .footer-logo {
+        margin-bottom: 18px;
+      }
 
-/* Text spacing under logo */
-.footer-logo + p,
-.info1 {
-  margin-bottom: 18px;
-  line-height: 1.6;
-}
+      /* Text spacing under logo */
+      .footer-logo+p,
+      .info1 {
+        margin-bottom: 18px;
+        line-height: 1.6;
+      }
 
-/* Contact spacing */
-.footer-number h4 {
-  margin-bottom: 10px;
-}
+      /* Contact spacing */
+      .footer-number h4 {
+        margin-bottom: 10px;
+      }
 
-.footer-number p {
-  margin-bottom: 0;
-}
+      .footer-number p {
+        margin-bottom: 0;
+      }
 
-/* Branch sections spacing */
-.footer-cap {
-  margin-bottom: 22px;
-}
+      /* Branch sections spacing */
+      .footer-cap {
+        margin-bottom: 22px;
+      }
 
-.footer-cap span {
-  display: block;
-  margin-bottom: 6px;
-  font-weight: 600;
-}
+      .footer-cap span {
+        display: block;
+        margin-bottom: 6px;
+        font-weight: 600;
+      }
 
-/* Instagram section spacing */
-.insta-light-grid {
-  margin-top: 10px;
-}
+      /* Instagram section spacing */
+      .insta-light-grid {
+        margin-top: 10px;
+      }
 
-/* Bottom footer spacing */
-.footer-bottom {
-  margin-top: 40px;
-  padding-top: 22px;
-}
+      /* Bottom footer spacing */
+      .footer-bottom {
+        margin-top: 40px;
+        padding-top: 22px;
+      }
 
-/* Footer social spacing */
-.footer-social span {
-  margin-right: 12px;
-}
+      /* Footer social spacing */
+      .footer-social span {
+        margin-right: 12px;
+      }
 
-.footer-social a {
-  margin-left: 8px;
-}
+      .footer-social a {
+        margin-left: 8px;
+      }
 
-/* Mobile refinements */
-@media (max-width: 768px) {
-  .site-footer {
-    padding-top: 60px;
-  }
+      /* Mobile refinements */
+      @media (max-width: 768px) {
+        .site-footer {
+          padding-top: 60px;
+        }
 
-  .footer-top .row > div {
-    margin-bottom: 40px;
-  }
-}
+        .footer-top .row>div {
+          margin-bottom: 40px;
+        }
+      }
 
-/* =========================
+      /* =========================
    FULL-WIDTH FOOTER BOTTOM
 ========================= */
-.footer-bottom-full {
-  width: 100vw;
-  border-top: 1px solid #ddd;
-  margin-top: 50px;
-  padding: 26px 0;
-  background: #f2f2f2;
-}
+      .footer-bottom-full {
+        width: 100vw;
+        border-top: 1px solid #ddd;
+        margin-top: 50px;
+        padding: 26px 0;
+        background: #f2f2f2;
+      }
 
-/* Inner alignment */
-.footer-bottom-inner {
-  max-width: 1200px;
-  margin: 0 auto;
-  padding: 0 20px;
+      /* Inner alignment */
+      .footer-bottom-inner {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 20px;
 
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  flex-wrap: wrap;
-}
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        flex-wrap: wrap;
+      }
 
-/* Copyright text */
-.footer-copy {
-  font-size: 14px;
-  color: #555;
-  margin: 0;
-}
+      /* Copyright text */
+      .footer-copy {
+        font-size: 14px;
+        color: #555;
+        margin: 0;
+      }
 
-/* Social alignment */
-.footer-social {
-  display: flex;
-  align-items: center;
-  gap: 14px;
-}
+      /* Social alignment */
+      .footer-social {
+        display: flex;
+        align-items: center;
+        gap: 14px;
+      }
 
-.footer-social span {
-  font-size: 14px;
-  color: #555;
-}
+      .footer-social span {
+        font-size: 14px;
+        color: #555;
+      }
 
-.footer-social a {
-  color: #555;
-  font-size: 15px;
-  transition: color 0.3s ease;
-}
+      .footer-social a {
+        color: #555;
+        font-size: 15px;
+        transition: color 0.3s ease;
+      }
 
-.footer-social a:hover {
-  color: #d32f2f;
-}
+      .footer-social a:hover {
+        color: #d32f2f;
+      }
 
-/* Mobile layout */
-@media (max-width: 768px) {
-  .footer-bottom-inner {
-    flex-direction: column;
-    gap: 14px;
-    text-align: center;
-  }
-}
+      /* Mobile layout */
+      @media (max-width: 768px) {
+        .footer-bottom-inner {
+          flex-direction: column;
+          gap: 14px;
+          text-align: center;
+        }
+      }
 
-/* =========================
+      /* =========================
    CONTACT SPACING FIX
 ========================= */
 
-/* Space between phone & email */
-.footer-number h4 {
-  margin-bottom: 14px; /* was too tight */
-}
+      /* Space between phone & email */
+      .footer-number h4 {
+        margin-bottom: 14px;
+        /* was too tight */
+      }
 
-.footer-number p {
-  margin-top: 6px;
-  line-height: 1.6;
-}
+      .footer-number p {
+        margin-top: 6px;
+        line-height: 1.6;
+      }
 
 
-/* =========================
+      /* =========================
    BRANCH SECTION SPACING
 ========================= */
 
-/* Space after "Our Branches" heading */
-.single-footer-caption h4 {
-  margin-bottom: 18px;
-}
-
-/* Space between branch title & address */
-.footer-cap span {
-  margin-top: 10px;
-  margin-bottom: 8px;
-  font-size: 15px;
-  font-weight: 600;
-  display: block;
-}
-
-/* Extra gap between Lohardaga block and Ranchi block */
-.footer-cap + .footer-cap {
-  margin-top: 26px;
-}
-
-
-</style>
-
-<script>
-document.addEventListener("DOMContentLoaded", function () {
-  const footerItems = document.querySelectorAll(".footer-ease");
-  const observer = new IntersectionObserver(entries => {
-    entries.forEach(entry => {
-      if (entry.isIntersecting) {
-        entry.target.classList.add("active");
-        observer.unobserve(entry.target);
+      /* Space after "Our Branches" heading */
+      .single-footer-caption h4 {
+        margin-bottom: 18px;
       }
-    });
-  }, { threshold: 0.2 });
 
-  footerItems.forEach(el => observer.observe(el));
-});
-</script>
+      /* Space between branch title & address */
+      .footer-cap span {
+        margin-top: 10px;
+        margin-bottom: 8px;
+        font-size: 15px;
+        font-weight: 600;
+        display: block;
+      }
 
-<div class="container">
+      /* Extra gap between Lohardaga block and Ranchi block */
+      .footer-cap+.footer-cap {
+        margin-top: 26px;
+      }
+    </style>
 
-  <!-- TOP FOOTER -->
-  <div class="footer-top footer-padding">
-    <div class="row d-flex justify-content-between">
+    <script>
+      document.addEventListener("DOMContentLoaded", function () {
+        const footerItems = document.querySelectorAll(".footer-ease");
+        const observer = new IntersectionObserver(entries => {
+          entries.forEach(entry => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("active");
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.2 });
 
-      <!-- LOGO + CONTACT -->
-      <div class="col-xl-3 col-lg-4 col-md-5 col-sm-8 footer-ease">
-        <div class="single-footer-caption mb-50">
-          <div class="footer-logo">
-            <a href="index.html">
-              <img src="/harbor-master/images/logo_screen.png" alt="">
-            </a>
+        footerItems.forEach(el => observer.observe(el));
+      });
+    </script>
+
+    <div class="container">
+
+      <!-- TOP FOOTER -->
+      <div class="footer-top footer-padding">
+        <div class="row d-flex justify-content-between">
+
+          <!-- LOGO + CONTACT -->
+          <div class="col-xl-3 col-lg-4 col-md-5 col-sm-8 footer-ease">
+            <div class="single-footer-caption mb-50">
+              <div class="footer-logo">
+                <a href="index.html">
+                  <img src="/harbor-master/images/logo_screen.png" alt="">
+                </a>
+              </div>
+
+              <p class="info1">
+                Feel free to contact us on the provided email or phone number.
+              </p>
+
+              <h4>
+                <span>+91 </span>
+                <a href="tel:+917349999119" style="text-decoration:none; color:#3e64ff ;">7349999119</a> /
+                <a href="tel:+917759893200" style="text-decoration:none; color: #3e64ff;">7759893200</a>
+              </h4>
+
+              <p>
+                <a href="mailto:soaestate.services@gmail.com" style="text-decoration:none;">
+                  soaestate.services@gmail.com
+                </a>
+              </p>
+            </div>
           </div>
 
-          <p class="info1">
-            Feel free to contact us on the provided email or phone number.
-          </p>
+          <!-- BRANCHES -->
+          <div class="col-xl-3 col-lg-2 col-md-5 col-sm-6 footer-ease">
+            <div class="single-footer-caption mb-50">
+              <h4 style="color: #3e64ff;">Our Branches</h4>
 
-          <h4>
-            <span>+91 </span>
-            <a    href="tel:+917349999119" style="text-decoration:none; color:#3e64ff ;">7349999119</a> /
-            <a href="tel:+917759893200" style="text-decoration:none; color: #3e64ff;">7759893200</a>
-          </h4>
+              <div class="footer-cap">
+                <span>Lohardaga</span>
+                <p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=Studio+of+Architecture+%26+Design,+Lohardaga"
+                    target="_blank" style="text-decoration:none;">
+                    Studio of Architecture & Design, P.W.D Road, Lohardaga – 835302
+                  </a>
+                </p>
+                <a class="map-box"
+                  href="https://www.google.com/maps/search/?api=1&query=Studio+of+Architecture+%26+Design,+Lohardaga"
+                  target="_blank"><b style="color: #3e64ff;">Open in Google Maps</b></a>
+              </div>
 
-          <p>
-            <a href="mailto:soaestate.services@gmail.com" style="text-decoration:none;">
-              soaestate.services@gmail.com
-            </a>
-          </p>
-        </div>
-      </div>
-
-      <!-- BRANCHES -->
-      <div class="col-xl-3 col-lg-2 col-md-5 col-sm-6 footer-ease">
-        <div class="single-footer-caption mb-50">
-          <h4 style="color: #3e64ff;">Our Branches</h4>
-
-          <div class="footer-cap">
-            <span>Lohardaga</span>
-            <p>
-              <a href="https://www.google.com/maps/search/?api=1&query=Studio+of+Architecture+%26+Design,+Lohardaga"
-                 target="_blank" style="text-decoration:none;">
-                Studio of Architecture & Design, P.W.D Road, Lohardaga – 835302
-              </a>
-            </p>
-            <a class="map-box"
-               href="https://www.google.com/maps/search/?api=1&query=Studio+of+Architecture+%26+Design,+Lohardaga"
-               target="_blank"><b style="color: #3e64ff;">Open in Google Maps</b></a>
+              <div class="footer-cap" style="margin-top:20px;">
+                <span>Ranchi</span>
+                <p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=Prarthna+Heights,+Ranchi" target="_blank"
+                    style="text-decoration:none;">
+                    301, Prarthna Heights, Ratu Road, Ranchi
+                  </a>
+                </p>
+                <a class="map-box" href="https://www.google.com/maps/search/?api=1&query=Prarthna+Heights,+Ranchi"
+                  target="_blank"><b style="color: #3e64ff;">Open in Google Maps</b></a>
+              </div>
+            </div>
           </div>
 
-          <div class="footer-cap" style="margin-top:20px;">
-            <span>Ranchi</span>
-            <p>
-              <a href="https://www.google.com/maps/search/?api=1&query=Prarthna+Heights,+Ranchi"
-                 target="_blank" style="text-decoration:none;">
-                301, Prarthna Heights, Ratu Road, Ranchi
-              </a>
-            </p>
-            <a class="map-box"
-               href="https://www.google.com/maps/search/?api=1&query=Prarthna+Heights,+Ranchi"
-               target="_blank"><b style="color: #3e64ff;">Open in Google Maps</b></a>
-          </div>
-        </div>
-      </div>
+          <!-- INSTAGRAM -->
+          <div class="col-xl-4 col-lg-4 col-md-5 col-sm-7 footer-ease">
 
-      <!-- INSTAGRAM -->
-<div class="col-xl-4 col-lg-4 col-md-5 col-sm-7 footer-ease">
+            <div class="single-footer-caption mb-50">
 
-  <div class="single-footer-caption mb-50">
-
-    <h4 style="
+              <h4 style="
       color:#333;
       margin-bottom:18px;
       font-weight:600;
     ">
-      Instagram Feed
-    </h4>
+                Instagram Feed
+              </h4>
 
-    <!-- Instagram Grid -->
-    <div class="insta-light-grid">
+              <!-- Instagram Grid -->
+              <div class="insta-light-grid">
 
-      <a href="#"><img src="/harbor-master/images/instagram1.png" alt=""></a>
-      <a href="#"><img src="/harbor-master/images/instagram2.png" alt=""></a>
-      <a href="#"><img src="/harbor-master/images/instagram3.png" alt=""></a>
-      <a href="#"><img src="/harbor-master/images/instagram4.png" alt=""></a>
-      <a href="#"><img src="/harbor-master/images/instagram5.png" alt=""></a>
-      <a href="#"><img src="/harbor-master/images/instagram6.png" alt=""></a>
+                <a href="#"><img src="/harbor-master/images/instagram1.png" alt=""></a>
+                <a href="#"><img src="/harbor-master/images/instagram2.png" alt=""></a>
+                <a href="#"><img src="/harbor-master/images/instagram3.png" alt=""></a>
+                <a href="#"><img src="/harbor-master/images/instagram4.png" alt=""></a>
+                <a href="#"><img src="/harbor-master/images/instagram5.png" alt=""></a>
+                <a href="#"><img src="/harbor-master/images/instagram6.png" alt=""></a>
 
-    </div>
+              </div>
+
+            </div>
+
+          </div>
+
+
+          <!-- BOTTOM FOOTER -->
+          <!-- FULL-WIDTH FOOTER BOTTOM -->
+          <div class="footer-bottom-full footer-ease">
+            <div class="footer-bottom-inner">
+
+              <p class="footer-copy">
+                ©
+                <script>document.write(new Date().getFullYear());</script>
+                Sand N Paper
+              </p>
+
+              <div class="footer-social">
+                <span>Follow Us</span>
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+              </div>
+
+            </div>
+          </div>
+
+
+        </div>
+  </footer>
+  <!-- FOOTER END -->
+
+
 
   </div>
 
-</div>
+  <script src="js/jquery-3.3.1.min.js"></script>
+  <script src="js/popper.min.js"></script>
+  <script src="js/bootstrap.min.js"></script>
+  <script src="js/owl.carousel.min.js"></script>
+  <script src="js/jquery.sticky.js"></script>
+  <script src="js/jquery.waypoints.min.js"></script>
+  <script src="js/jquery.animateNumber.min.js"></script>
+  <script src="js/jquery.fancybox.min.js"></script>
+  <script src="js/jquery.easing.1.3.js"></script>
+  <script src="js/aos.js"></script>
 
-
-  <!-- BOTTOM FOOTER -->
-  <!-- FULL-WIDTH FOOTER BOTTOM -->
-<div class="footer-bottom-full footer-ease">
-  <div class="footer-bottom-inner">
-
-    <p class="footer-copy">
-      © <script>document.write(new Date().getFullYear());</script>
-      SOAESTATE | Made with ❤️ by <strong>DaNg</strong>
-    </p>
-
-    <div class="footer-social">
-      <span>Follow Us</span>
-      <a href="#"><i class="fab fa-facebook-f"></i></a>
-      <a href="#"><i class="fab fa-instagram"></i></a>
-      <a href="#"><i class="fab fa-twitter"></i></a>
-    </div>
-
-  </div>
-</div>
-
-
-</div>
-</footer>
-<!-- FOOTER END -->
+  <script src="js/main.js"></script>
 
 
 
-    </div>
-
-    <script src="js/jquery-3.3.1.min.js"></script>
-    <script src="js/popper.min.js"></script>
-    <script src="js/bootstrap.min.js"></script>
-    <script src="js/owl.carousel.min.js"></script>
-    <script src="js/jquery.sticky.js"></script>
-    <script src="js/jquery.waypoints.min.js"></script>
-    <script src="js/jquery.animateNumber.min.js"></script>
-    <script src="js/jquery.fancybox.min.js"></script>
-    <script src="js/jquery.easing.1.3.js"></script>
-    <script src="js/aos.js"></script>
-
-    <script src="js/main.js"></script>
-
-     
-
-  </body>
+</body>
 
 </html>
