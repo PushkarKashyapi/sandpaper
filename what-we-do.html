@@ -6,7 +6,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
 
-  <link rel="shortcut icon" type="image/x-icon" href="/harbor-master/images/favicon.ico">
+  <link rel="shortcut icon" type="image/x-icon" href="/images/favicon.ico">
   <link href="https://fonts.googleapis.com/css?family=Playfair+Display:400,700i,900|Roboto&display=swap"
     rel="stylesheet">
 
@@ -31,15 +31,11 @@
   <div id="preloader-active">
     <div class="preloader-container">
 
-      <!-- LOGO -->
-      <img src="/harbor-master/images/logo_screen.png" alt="Sand N Paper Logo" class="preloader-logo">
-
-      <!-- LOADING BAR -->
-      <div class="loader-track">
-        <div class="loader-progress"></div>
-
-        <!-- SNAIL -->
-        <div class="loader-snail">🐌</div>
+      <!-- CIRCULAR SPINNER & LOGO AT CENTER -->
+      <div class="circular-loader-wrap">
+        <div class="circular-spinner"></div>
+        <div class="circular-pulse-ring"></div>
+        <img src="images/logo_screen.png" alt="Sand N Paper Logo" class="preloader-logo-center">
       </div>
 
       <!-- TAGLINE -->
@@ -50,107 +46,97 @@
 
   <style>
     /* =========================
-   PRELOADER BASE
-========================= */
+       CIRCULAR PRELOADER
+    ========================= */
     #preloader-active {
       position: fixed;
       inset: 0;
-      background: #f6f5f5;
+      background: #f8fafc;
       z-index: 99999;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: opacity 0.5s cubic-bezier(0.4, 0, 0.2, 1), visibility 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    .preloader-container {
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      gap: 22px;
+      align-items: center;
+    }
+
+    /* CIRCULAR WRAPPER WITH LOGO AT CENTER */
+    .circular-loader-wrap {
+      position: relative;
+      width: 140px;
+      height: 140px;
       display: flex;
       align-items: center;
       justify-content: center;
     }
 
-    /* Container */
-    .preloader-container {
-      text-align: center;
-      display: flex;
-      flex-direction: column;
-      gap: 30px;
-      /* more breathing space */
-      align-items: center;
+    /* ROTATING OUTER SPINNER RING */
+    .circular-spinner {
+      position: absolute;
+      inset: 0;
+      border-radius: 50%;
+      border: 3.5px solid rgba(62, 100, 255, 0.12);
+      border-top-color: #3e64ff;
+      border-right-color: #3e64ff;
+      animation: spinCircle 1.1s cubic-bezier(0.55, 0.15, 0.45, 0.85) infinite;
+      box-shadow: 0 0 18px rgba(62, 100, 255, 0.15);
     }
 
-    /* =========================
-   LOGO (slightly smaller)
-========================= */
-    .preloader-logo {
-      width: 105px;
-      /* reduced from 130 */
+    /* PULSING INNER RING */
+    .circular-pulse-ring {
+      position: absolute;
+      inset: -6px;
+      border-radius: 50%;
+      border: 2px dashed rgba(62, 100, 255, 0.3);
+      animation: spinCircleReverse 3.5s linear infinite;
+    }
+
+    /* LOGO PERFECTLY CENTERED */
+    .preloader-logo-center {
+      width: 80px;
+      height: auto;
+      object-fit: contain;
+      z-index: 2;
       animation: logoPulse 1.8s ease-in-out infinite;
     }
 
-    /* =========================
-   LOADING BAR
-========================= */
-    .loader-track {
-      position: relative;
-      width: 340px;
-      height: 7px;
-      background: rgba(62, 100, 255, 0.15);
-      border-radius: 8px;
-      overflow: hidden;
-    }
-
-    /* Progress fill */
-    .loader-progress {
-      position: absolute;
-      height: 100%;
-      width: 0%;
-      background: #3e64ff;
-      border-radius: 8px;
-      animation: loadBar 3s ease-in-out forwards;
-    }
-
-    /* =========================
-   SNAIL (bigger & clean)
-========================= */
-    .loader-snail {
-      position: absolute;
-      top: -34px;
-      /* lifted higher so no squeeze */
-      left: 0;
-      font-size: 30px;
-      /* increased size */
-      line-height: 1;
-      animation: snailMove 3s ease-in-out forwards;
-    }
-
-    /* =========================
-   TEXT
-========================= */
+    /* TAGLINE TEXT */
     .preloader-text {
-      font-size: 12px;
-      letter-spacing: 0.22em;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.24em;
       text-transform: uppercase;
-      color: #555;
+      color: #475569;
+      margin: 0;
       animation: fadeText 1.6s ease-in-out infinite;
     }
 
-    /* =========================
-   ANIMATIONS
-========================= */
-    @keyframes loadBar {
-      from {
-        width: 0%;
+    /* ANIMATIONS */
+    @keyframes spinCircle {
+      0% {
+        transform: rotate(0deg);
       }
 
-      to {
-        width: 100%;
+      100% {
+        transform: rotate(360deg);
       }
     }
 
-    @keyframes snailMove {
-      from {
-        left: 0%;
+    @keyframes spinCircleReverse {
+      0% {
+        transform: rotate(360deg);
       }
 
-      to {
-        left: calc(100% - 30px);
+      100% {
+        transform: rotate(0deg);
       }
-
-      /* matches snail size */
     }
 
     @keyframes logoPulse {
@@ -161,7 +147,7 @@
       }
 
       50% {
-        transform: scale(1.05);
+        transform: scale(1.06);
       }
     }
 
@@ -169,7 +155,7 @@
 
       0%,
       100% {
-        opacity: 0.4;
+        opacity: 0.45;
       }
 
       50% {
@@ -177,31 +163,51 @@
       }
     }
 
-    /* =========================
-   EXIT EFFECT
-========================= */
+    /* EXIT EFFECT */
     #preloader-active.hide {
       opacity: 0;
       visibility: hidden;
-      transition: opacity 0.7s ease;
     }
   </style>
 
   <script>
-    /* =========================
-       FORCE 3s PRELOADER
-    ========================= */
-    window.addEventListener("load", function () {
+    document.addEventListener("DOMContentLoaded", function () {
       const preloader = document.getElementById("preloader-active");
 
-      setTimeout(() => {
-        preloader.classList.add("hide");
-
+      // Hide preloader when page completes loading
+      window.addEventListener("load", function () {
         setTimeout(() => {
-          preloader.style.display = "none";
-        }, 700);
+          if (preloader) {
+            preloader.classList.add("hide");
+            setTimeout(() => {
+              preloader.style.display = "none";
+            }, 500);
+          }
+        }, 800);
+      });
 
-      }, 1500);
+      // Show preloader when navigating to another internal page
+      document.querySelectorAll("a[href]").forEach(link => {
+        const href = link.getAttribute("href");
+        if (
+          href &&
+          !href.startsWith("#") &&
+          !href.startsWith("javascript") &&
+          !href.startsWith("mailto:") &&
+          !href.startsWith("tel:") &&
+          !href.startsWith("http://") &&
+          !href.startsWith("https://") &&
+          link.getAttribute("target") !== "_blank"
+        ) {
+          link.addEventListener("click", function () {
+            if (preloader) {
+              preloader.style.display = "flex";
+              preloader.offsetHeight;
+              preloader.classList.remove("hide");
+            }
+          });
+        }
+      });
     });
   </script>
   <!-- PRELOADER END -->
@@ -229,14 +235,14 @@
             <nav class="site-navigation text-right ml-auto " role="navigation">
               <ul class="site-menu main-menu js-clone-nav ml-auto d-none d-lg-block">
                 <li><a href="index.html" class="nav-link">Home</a></li>
-                <li><a href="work.html" class="nav-link">Work</a></li>
+                <li><a href="work.html" class="nav-link">Projects</a></li>
                 <li class="active"><a href="what-we-do.html" class="nav-link">Services</a></li>
               </ul>
             </nav>
           </div>
           <div class="col-lg-4 text-center">
             <div class="site-logo">
-              <a href="index.html">Sand N Paper</a>
+              <a href="index.html"><img src="images/logo_1.png" alt="Sand N Paper" class="header-logo-img"></a>
             </div>
 
 
@@ -248,7 +254,7 @@
             <nav class="site-navigation text-left mr-auto " role="navigation">
               <ul class="site-menu main-menu js-clone-nav ml-auto d-none d-lg-block">
                 <li><a href="about.html" class="nav-link">About</a></li>
-                <li><a href="gallery.html" class="nav-link">Projects</a></li>
+                <li><a href="gallery.html" class="nav-link">Gallery</a></li>
                 <li><a href="https://form.jotform.com/253622293999472" class="nav-link">Contact</a></li>
               </ul>
             </nav>
@@ -286,7 +292,7 @@
         <div class="row mb-5 align-items-center">
           <div class="col-md-7">
             <h2 class="heading-39291 text-black mb-3">What We Do</h2>
-            <p class="text-black">We provide architectural solutions, interior & exterior design, 3D elevations, map
+            <p class="text-black">We provide architectural solutions, exterior design, 3D elevations, map
               approvals, boundary development, and site supervision.</p>
           </div>
         </div>
@@ -306,8 +312,8 @@
               <span class="img-wrap mb-5">
                 <img src="fonts/flaticon/svg/003-lamp.svg" alt="Image" class="img-fluid">
               </span>
-              <h3 class="mb-4"><a href="#">Interior</a></h3>
-              <p>Space planning, aesthetics, functionality, and comfort define great interiors.</p>
+              <h3 class="mb-4"><a href="#">Site Supervision</a></h3>
+              <p>Quality control, structural inspection, and field compliance on site.</p>
             </div>
           </div>
 
@@ -810,12 +816,12 @@
                 <!-- Instagram Grid -->
                 <div class="insta-light-grid">
 
-                  <a href="#"><img src="/harbor-master/images/instagram1.png" alt=""></a>
-                  <a href="#"><img src="/harbor-master/images/instagram2.png" alt=""></a>
-                  <a href="#"><img src="/harbor-master/images/instagram3.png" alt=""></a>
-                  <a href="#"><img src="/harbor-master/images/instagram4.png" alt=""></a>
-                  <a href="#"><img src="/harbor-master/images/instagram5.png" alt=""></a>
-                  <a href="#"><img src="/harbor-master/images/instagram6.png" alt=""></a>
+                  <a href="#"><img src="/images/instagram1.png" alt=""></a>
+                  <a href="#"><img src="/images/instagram2.png" alt=""></a>
+                  <a href="#"><img src="/images/instagram3.png" alt=""></a>
+                  <a href="#"><img src="/images/instagram4.png" alt=""></a>
+                  <a href="#"><img src="/images/instagram5.png" alt=""></a>
+                  <a href="#"><img src="/images/instagram6.png" alt=""></a>
 
                 </div>
 

@@ -465,25 +465,45 @@ h1, h2, h3, h4, h5,
   position: relative;
   top: 0;
   width: 100%;
-  padding: 1rem; }
+  padding: 0.2rem 1rem; }
   @media (max-width: 991.98px) {
     .site-navbar {
-      padding-top: 3rem;
-      padding-bottom: 3rem; } }
+      padding-top: 1rem;
+      padding-bottom: 1rem; } }
   .site-navbar .toggle-button {
     position: absolute;
     right: 0px; }
   .site-navbar .site-logo {
     margin: 0;
     padding: 0;
-    font-size: 1.7rem; }
+    display: flex;
+    align-items: center;
+    justify-content: center; }
     .site-navbar .site-logo a {
       color: #3e64ff;
-      text-transform: lowercase; }
+      text-transform: lowercase;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 100%; }
+    .site-navbar .site-logo img.header-logo-img {
+      height: 135px;
+      max-height: 150px;
+      width: auto;
+      max-width: 320px;
+      object-fit: contain;
+      display: block;
+      transition: transform 0.3s ease, height 0.3s ease; }
+    .site-navbar .site-logo a:hover img.header-logo-img {
+      transform: scale(1.03); }
     @media (max-width: 991.98px) {
       .site-navbar .site-logo {
         float: left;
-        position: relative; } }
+        position: relative; }
+      .site-navbar .site-logo img.header-logo-img {
+        height: 90px;
+        max-height: 95px;
+        max-width: 240px; } }
   .site-navbar .site-navigation.border-bottom {
     border-bottom: 1px solid white !important; }
   .site-navbar .site-navigation .site-menu {
@@ -762,6 +782,9 @@ h1, h2, h3, h4, h5,
     box-shadow: 4px 0 20px -5px rgba(0, 0, 0, 0.2); }
     .sticky-wrapper.is-sticky .site-navbar .site-logo a {
       color: #3e64ff; }
+    .sticky-wrapper.is-sticky .site-navbar .site-logo img.header-logo-img {
+      height: 105px;
+      max-height: 110px; }
     .sticky-wrapper.is-sticky .site-navbar ul li a {
       color: #000 !important; }
       .sticky-wrapper.is-sticky .site-navbar ul li a.active {
@@ -1645,7 +1668,12 @@ h1, h2, h3, h4, h5,
 
 .box-92819 {
   z-index: 2;
-  background: #fff;
+  background: rgba(255, 255, 255, 0.12);
+  -webkit-backdrop-filter: blur(16px);
+  backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.25);
+  border-radius: 16px;
   padding: 4rem;
   position: absolute;
   top: 50%;
