@@ -6,7 +6,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
 
-  <link rel="shortcut icon" type="image/x-icon" href="/images/favicon.ico">
+  <link rel="shortcut icon" type="image/x-icon" href="images/favicon.ico">
   <link href="https://fonts.googleapis.com/css?family=Playfair+Display:400,700i,900|Roboto&display=swap"
     rel="stylesheet">
 
@@ -306,36 +306,36 @@
           <div class="col-lg-6">
             <div class="media-02819 fade-up">
               <a href="work.html" class="img-link">
-                <img src="images/architecture.png" alt="Image" class="img-fluid">
+                <img src="images/architecture.png" alt="Creative Architecture Design" class="img-fluid">
               </a>
-              <h3><a href="#">Creative Architecture Design</a></h3>
+              <h3><a href="work.html">Creative Architecture Design</a></h3>
             </div>
           </div>
 
           <div class="col-lg-6">
             <div class="media-02819 fade-up">
               <a href="work.html" class="img-link">
-                <img src="images/img_2.jpg" alt="Image" class="img-fluid">
+                <img src="images/img_2.png" alt="Exterior Design" class="img-fluid">
               </a>
-              <h3><a href="#">Exterior Design</a></h3>
+              <h3><a href="work.html">Exterior Design</a></h3>
             </div>
           </div>
 
           <div class="col-lg-6">
             <div class="media-02819 fade-up">
               <a href="work.html" class="img-link">
-                <img src="images/realmap.png" alt="Image" class="img-fluid">
+                <img src="images/realmap.png" alt="Map Approvals" class="img-fluid">
               </a>
-              <h3><a href="#">Map Approvals</a></h3>
+              <h3><a href="work.html">Map Approvals</a></h3>
             </div>
           </div>
 
           <div class="col-lg-6">
             <div class="media-02819 fade-up">
               <a href="work.html" class="img-link">
-                <img src="images/eleation.png" alt="Image" class="img-fluid">
+                <img src="images/eleation.png" alt="3D Elevations" class="img-fluid">
               </a>
-              <h3><a href="#">3D Elevations</a></h3>
+              <h3><a href="work.html">3D Elevations</a></h3>
             </div>
           </div>
 
@@ -352,6 +352,69 @@
           .fade-up.active {
             opacity: 1;
             transform: translateY(0);
+          }
+
+          /* UNIFORM CARD & IMAGE RENDERING */
+          .media-02819 {
+            margin-bottom: 40px;
+            background: #ffffff;
+            border-radius: 16px;
+            overflow: hidden;
+            border: 1px solid rgba(0, 0, 0, 0.08);
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+            transition: transform 0.35s ease, box-shadow 0.35s ease;
+          }
+
+          .media-02819:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 16px 36px rgba(0, 0, 0, 0.12);
+          }
+
+          .media-02819 .img-link {
+            display: block !important;
+            position: relative !important;
+            width: 100%;
+            height: 320px;
+            overflow: hidden;
+            border-radius: 16px 16px 0 0;
+            background: #0f172a;
+            margin-bottom: 0 !important;
+            bottom: 0 !important;
+          }
+
+          @media (max-width: 768px) {
+            .media-02819 .img-link {
+              height: 240px;
+            }
+          }
+
+          .media-02819 .img-link img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center;
+            transition: transform 0.5s cubic-bezier(0.25, 1, 0.5, 1);
+          }
+
+          .media-02819:hover .img-link img {
+            transform: scale(1.06);
+          }
+
+          .media-02819 h3 {
+            padding: 20px 24px;
+            margin-bottom: 0;
+            font-size: 19px;
+            font-weight: 600;
+          }
+
+          .media-02819 h3 a {
+            color: #1e293b;
+            text-decoration: none;
+            transition: color 0.2s ease;
+          }
+
+          .media-02819 h3 a:hover {
+            color: #3e64ff;
           }
         </style>
 
@@ -548,7 +611,7 @@
 
 
   <!-- FOOTER START -->
-  <footer class="site-footer footer-bg" style="background:#f2f2f2; padding-top:70px;">
+  <footer class="site-footer footer-bg" style="background:#f2f2f2; padding-top:70px; width: 100%;">
 
     <style>
       /* Ease-in animation */
@@ -567,18 +630,13 @@
       .map-box {
         display: inline-block;
         margin-top: 8px;
-
-
         color: #000;
-        /* text always black */
         font-size: 13px;
         border-radius: 4px;
         text-decoration: none;
         background: transparent;
         transition: background 0.3s ease, border-color 0.3s ease;
       }
-
-
 
       /* Light footer text tuning */
       .site-footer p,
@@ -602,7 +660,6 @@
         grid-template-columns: repeat(3, 1fr);
         gap: 12px;
         background: transparent;
-        /* matches footer */
       }
 
       .insta-light-grid a {
@@ -619,52 +676,42 @@
         border-radius: 6px;
       }
 
-      /* Subtle hover (premium, not flashy) */
       .insta-light-grid a:hover img {
         transform: scale(1.05);
         box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
       }
 
-      /* Mobile optimization */
       @media (max-width: 576px) {
         .insta-light-grid {
           gap: 10px;
         }
       }
 
-      /* =========================
-   PREMIUM FOOTER SPACING
-========================= */
-
       /* Overall footer padding */
       .site-footer {
-        padding-top: 80px;
-        padding-bottom: 40px;
+        padding-top: 70px;
+        padding-bottom: 0px;
+        background-color: #f2f2f2;
       }
 
-      /* Space between footer columns */
       .footer-top .row>div {
         margin-bottom: 50px;
       }
 
-      /* Individual footer blocks spacing */
       .single-footer-caption {
         padding-right: 10px;
       }
 
-      /* Logo spacing */
       .footer-logo {
         margin-bottom: 18px;
       }
 
-      /* Text spacing under logo */
       .footer-logo+p,
       .info1 {
         margin-bottom: 18px;
         line-height: 1.6;
       }
 
-      /* Contact spacing */
       .footer-number h4 {
         margin-bottom: 10px;
       }
@@ -673,7 +720,6 @@
         margin-bottom: 0;
       }
 
-      /* Branch sections spacing */
       .footer-cap {
         margin-bottom: 22px;
       }
@@ -684,30 +730,13 @@
         font-weight: 600;
       }
 
-      /* Instagram section spacing */
       .insta-light-grid {
         margin-top: 10px;
       }
 
-      /* Bottom footer spacing */
-      .footer-bottom {
-        margin-top: 40px;
-        padding-top: 22px;
-      }
-
-      /* Footer social spacing */
-      .footer-social span {
-        margin-right: 12px;
-      }
-
-      .footer-social a {
-        margin-left: 8px;
-      }
-
-      /* Mobile refinements */
       @media (max-width: 768px) {
         .site-footer {
-          padding-top: 60px;
+          padding-top: 50px;
         }
 
         .footer-top .row>div {
@@ -715,37 +744,31 @@
         }
       }
 
-      /* =========================
-   FULL-WIDTH FOOTER BOTTOM
-========================= */
+      /* FULL-WIDTH FOOTER BOTTOM */
       .footer-bottom-full {
-        width: 100vw;
-        border-top: 1px solid #ddd;
-        margin-top: 50px;
-        padding: 26px 0;
-        background: #f2f2f2;
+        width: 100%;
+        border-top: 1px solid #e2e8f0;
+        margin-top: 30px;
+        padding: 24px 0;
+        background: #e8e8e8;
       }
 
-      /* Inner alignment */
       .footer-bottom-inner {
         max-width: 1200px;
         margin: 0 auto;
         padding: 0 20px;
-
         display: flex;
         align-items: center;
         justify-content: space-between;
         flex-wrap: wrap;
       }
 
-      /* Copyright text */
       .footer-copy {
         font-size: 14px;
         color: #555;
         margin: 0;
       }
 
-      /* Social alignment */
       .footer-social {
         display: flex;
         align-items: center;
@@ -767,52 +790,12 @@
         color: #d32f2f;
       }
 
-      /* Mobile layout */
       @media (max-width: 768px) {
         .footer-bottom-inner {
           flex-direction: column;
           gap: 14px;
           text-align: center;
         }
-      }
-
-      /* =========================
-   CONTACT SPACING FIX
-========================= */
-
-      /* Space between phone & email */
-      .footer-number h4 {
-        margin-bottom: 14px;
-        /* was too tight */
-      }
-
-      .footer-number p {
-        margin-top: 6px;
-        line-height: 1.6;
-      }
-
-
-      /* =========================
-   BRANCH SECTION SPACING
-========================= */
-
-      /* Space after "Our Branches" heading */
-      .single-footer-caption h4 {
-        margin-bottom: 18px;
-      }
-
-      /* Space between branch title & address */
-      .footer-cap span {
-        margin-top: 10px;
-        margin-bottom: 8px;
-        font-size: 15px;
-        font-weight: 600;
-        display: block;
-      }
-
-      /* Extra gap between Lohardaga block and Ranchi block */
-      .footer-cap+.footer-cap {
-        margin-top: 26px;
       }
     </style>
 
@@ -833,7 +816,6 @@
     </script>
 
     <div class="container">
-
       <!-- TOP FOOTER -->
       <div class="footer-top footer-padding">
         <div class="row d-flex justify-content-between">
@@ -841,11 +823,7 @@
           <!-- LOGO + CONTACT -->
           <div class="col-xl-3 col-lg-4 col-md-5 col-sm-8 footer-ease">
             <div class="single-footer-caption mb-50">
-              <div class="footer-logo">
-                <a href="index.html">
-                  <img src="/harbor-master/images/logo_screen.png" alt="">
-                </a>
-              </div>
+
 
               <p class="info1">
                 Feel free to contact us on the provided email or phone number.
@@ -858,8 +836,8 @@
               </h4>
 
               <p>
-                <a href="mailto:soaestate.services@gmail.com" style="text-decoration:none;">
-                  soaestate.services@gmail.com
+                <a href="mailto:sandnpaper@gmail.com" style="text-decoration:none;">
+                  sandnpaper@gmail.com
                 </a>
               </p>
             </div>
@@ -899,57 +877,45 @@
 
           <!-- INSTAGRAM -->
           <div class="col-xl-4 col-lg-4 col-md-5 col-sm-7 footer-ease">
-
             <div class="single-footer-caption mb-50">
-
-              <h4 style="
-      color:#333;
-      margin-bottom:18px;
-      font-weight:600;
-    ">
+              <h4 style="color:#333; margin-bottom:18px; font-weight:600;">
                 Instagram Feed
               </h4>
 
               <!-- Instagram Grid -->
               <div class="insta-light-grid">
-
-                <a href="#"><img src="/images/instagram1.png" alt=""></a>
-                <a href="#"><img src="/images/instagram2.png" alt=""></a>
-                <a href="#"><img src="/images/instagram3.png" alt=""></a>
-                <a href="#"><img src="/images/instagram4.png" alt=""></a>
-                <a href="#"><img src="/images/instagram5.png" alt=""></a>
-                <a href="#"><img src="/images/instagram6.png" alt=""></a>
-
+                <a href="#"><img src="images/instagram1.png" alt="Instagram 1"></a>
+                <a href="#"><img src="images/instagram2.png" alt="Instagram 2"></a>
+                <a href="#"><img src="images/instagram3.png" alt="Instagram 3"></a>
+                <a href="#"><img src="images/instagram4.png" alt="Instagram 4"></a>
+                <a href="#"><img src="images/instagram5.png" alt="Instagram 5"></a>
+                <a href="#"><img src="images/instagram6.png" alt="Instagram 6"></a>
               </div>
-
-            </div>
-
-          </div>
-
-
-          <!-- BOTTOM FOOTER -->
-          <!-- FULL-WIDTH FOOTER BOTTOM -->
-          <div class="footer-bottom-full footer-ease">
-            <div class="footer-bottom-inner">
-
-              <p class="footer-copy">
-                ©
-                <script>document.write(new Date().getFullYear());</script>
-                Sand N Paper
-              </p>
-
-              <div class="footer-social">
-                <span>Follow Us</span>
-                <a href="#"><i class="fab fa-facebook-f"></i></a>
-                <a href="#"><i class="fab fa-instagram"></i></a>
-                <a href="#"><i class="fab fa-twitter"></i></a>
-              </div>
-
             </div>
           </div>
-
 
         </div>
+      </div>
+    </div>
+
+    <!-- FULL-WIDTH FOOTER BOTTOM -->
+    <div class="footer-bottom-full footer-ease">
+      <div class="footer-bottom-inner">
+        <p class="footer-copy">
+          ©
+          <script>document.write(new Date().getFullYear());</script>
+          Sand N Paper
+        </p>
+
+        <div class="footer-social">
+          <span>Follow Us</span>
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+        </div>
+      </div>
+    </div>
+
   </footer>
   <!-- FOOTER END -->
 
