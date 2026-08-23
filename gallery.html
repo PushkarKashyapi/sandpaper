@@ -301,7 +301,7 @@
           <!-- RADIAL RING CENTER PREVIEW NODE -->
           <div class="radial-center-node" id="radial-center">
             <div class="center-img-wrap">
-              <img src="images/arch1.jpg" id="radial-center-img" alt="Selected Project">
+              <img src="images/architecture1.png" id="radial-center-img" alt="Selected Project">
             </div>
             <div class="center-info-wrap">
               <span class="badge badge-pill badge-primary mb-1" id="radial-center-badge">Architecture</span>
@@ -315,73 +315,39 @@
           <div class="radial-nodes-ring" id="radial-nodes-ring">
 
             <!-- NODE 0 -->
-            <div class="radial-node-item active" data-index="0" data-img="images/arch1.jpg"
+            <div class="radial-node-item active" data-index="0" data-img="images/architecture1.png"
               data-title="Architectural Planning" data-category="Architecture"
               data-desc="End-to-end structural layouts, floor plans, and spatial optimization."
               data-location="Ranchi & Lohardaga">
-              <div class="node-thumb"><img src="images/arch1.jpg" alt="Thumb"></div>
+              <div class="node-thumb"><img src="images/architecture1.png" alt="Thumb"></div>
               <span class="node-tooltip">Architectural Planning</span>
             </div>
 
             <!-- NODE 1 -->
-            <div class="radial-node-item" data-index="1" data-img="images/3d1.png"
-              data-title="3D Exterior Visualization" data-category="3D Renders"
+            <div class="radial-node-item" data-index="1" data-img="images/3D rendering.png" data-title="3D Rendering"
+              data-category="3D Renders"
               data-desc="Ultra-realistic exterior rendering depicting materials and lighting."
               data-location="Commercial & Residential">
-              <div class="node-thumb"><img src="images/3d1.png" alt="Thumb"></div>
-              <span class="node-tooltip">3D Exterior Render</span>
+              <div class="node-thumb"><img src="images/3D rendering.png" alt="Thumb"></div>
+              <span class="node-tooltip">3D Rendering</span>
             </div>
 
             <!-- NODE 2 -->
-            <div class="radial-node-item" data-index="2" data-img="images/3d2.png"
-              data-title="3D Architectural Rendering" data-category="3D Renders"
-              data-desc="High-resolution 3D perspective modeling highlighting materials and facade detail."
-              data-location="Ranchi">
-              <div class="node-thumb"><img src="images/3d2.png" alt="Thumb"></div>
-              <span class="node-tooltip">3D Perspective Render</span>
+            <div class="radial-node-item" data-index="2" data-img="images/muncipal.png"
+              data-title="Municipal Map Approval" data-category="Approvals"
+              data-desc="Technical floor plan compliance according to statutory standards."
+              data-location="Development Bodies">
+              <div class="node-thumb"><img src="images/muncipal.png" alt="Thumb"></div>
+              <span class="node-tooltip">Municipal Map Approval</span>
             </div>
 
             <!-- NODE 3 -->
-            <div class="radial-node-item" data-index="3" data-img="images/maps1.png" data-title="Municipal Map Approval"
-              data-category="Approvals" data-desc="Technical floor plan compliance according to statutory standards."
-              data-location="Development Bodies">
-              <div class="node-thumb"><img src="images/maps1.png" alt="Thumb"></div>
-              <span class="node-tooltip">Map Approval</span>
-            </div>
-
-            <!-- NODE 4 -->
-            <div class="radial-node-item" data-index="4" data-img="images/eleation.png"
-              data-title="Photorealistic Facade" data-category="3D Renders"
-              data-desc="3D facade elevation modeling showing exact cladding & balcony design." data-location="Ranchi">
-              <div class="node-thumb"><img src="images/eleation.png" alt="Thumb"></div>
-              <span class="node-tooltip">Photorealistic Facade</span>
-            </div>
-
-            <!-- NODE 5 -->
-            <div class="radial-node-item" data-index="5" data-img="images/arch2.jpg" data-title="Concept Construction"
-              data-category="Architecture"
-              data-desc="Blueprint-to-build solution covering working drawings and supervision."
-              data-location="Jharkhand">
-              <div class="node-thumb"><img src="images/arch2.jpg" alt="Thumb"></div>
-              <span class="node-tooltip">Concept Construction</span>
-            </div>
-
-            <!-- NODE 6 -->
-            <div class="radial-node-item" data-index="6" data-img="images/maps2.jpg"
+            <div class="radial-node-item" data-index="3" data-img="images/structural.png"
               data-title="Structural Boundary Layout" data-category="Approvals"
               data-desc="Durable perimeter layout planning and boundary wall engineering compliance."
               data-location="Lohardaga">
-              <div class="node-thumb"><img src="images/maps2.jpg" alt="Thumb"></div>
-              <span class="node-tooltip">Boundary Layout</span>
-            </div>
-
-            <!-- NODE 7 -->
-            <div class="radial-node-item" data-index="7" data-img="images/maps2.jpg" data-title="Statutory Clearance"
-              data-category="Approvals"
-              data-desc="Building permit clearance, environmental check, and boundary verification."
-              data-location="Jharkhand State">
-              <div class="node-thumb"><img src="images/maps2.jpg" alt="Thumb"></div>
-              <span class="node-tooltip">Statutory Clearance</span>
+              <div class="node-thumb"><img src="images/structural.png" alt="Thumb"></div>
+              <span class="node-tooltip">Structural Boundary Layout</span>
             </div>
 
           </div>
@@ -811,9 +777,9 @@
     .gta-radial-backdrop {
       position: absolute;
       inset: 0;
-      background: rgba(15, 23, 42, 0.25);
-      backdrop-filter: blur(2px);
-      -webkit-backdrop-filter: blur(2px);
+      background: rgba(15, 23, 42, 0.75);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
     }
 
     .gta-radial-container {
@@ -830,6 +796,9 @@
     /* CENTER NODE */
     .radial-center-node {
       position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
       width: 250px;
       height: 250px;
       border-radius: 50%;
@@ -885,13 +854,23 @@
       cursor: pointer;
       transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
       z-index: 5;
+    }
+
+    .node-thumb {
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
       overflow: hidden;
+      display: block;
     }
 
     .node-thumb img {
       width: 100%;
       height: 100%;
       object-fit: cover;
+      object-position: center;
+      display: block;
+      border-radius: 50%;
     }
 
     .radial-node-item:hover,
@@ -1069,6 +1048,11 @@
       .radial-center-node {
         width: 160px;
         height: 160px;
+      }
+
+      .radial-node-item {
+        width: 56px;
+        height: 56px;
       }
     }
 
@@ -1300,7 +1284,7 @@
           centerDesc.textContent = desc;
           centerLocation.textContent = "📍 " + location;
 
-          heroBg.style.backgroundImage = `url('${img}')`;
+          heroBg.style.backgroundImage = `url('${encodeURI(img)}')`;
         }
 
         node.addEventListener("mouseenter", function () { activateNode(this); });
