@@ -269,93 +269,40 @@
 
 
 
-    <!-- HERO SECTION WITH RADIAL WHEEL SELECTOR -->
+    <!-- HERO SECTION WITH AUTOMATIC BACKGROUND SLIDESHOW -->
     <div class="gta-hero-wrapper position-relative fade-scroll">
 
       <!-- HERO COVER IMAGE BACKGROUND -->
-      <div class="gta-hero-bg" id="gta-hero-bg" style="background-image: url('images/hero_1.jpg');"></div>
+      <div class="gta-hero-bg" id="gta-hero-bg" style="background-image: url('images/architecture1.png');"></div>
       <div class="gta-hero-overlay"></div>
 
-      <!-- HERO INTRO CONTENT & BADGE -->
+      <!-- HERO CONTENT CONTAINER -->
       <div class="container h-100 position-relative z-index-2 d-flex flex-column justify-content-between py-5">
+
+        <!-- TOP INTRO HEADING -->
         <div class="row pt-4">
           <div class="col-lg-7">
-            <span class="badge badge-primary px-3 py-2 text-uppercase tracking-wider font-weight-bold mb-3">Interactive
-              Showcase</span>
+            <span class="badge badge-primary px-3 py-2 text-uppercase tracking-wider font-weight-bold mb-3">Interactive Showcase</span>
             <h1 class="text-white font-weight-bold display-4 mb-3">Sand N Paper Projects</h1>
-            <p class="text-light leading-relaxed mb-4">
+            <p class="text-light leading-relaxed mb-0">
               Explore our architectural blueprints, 3D exterior renderings, elevations, and approved site maps.
-              <span class="d-block text-primary font-weight-bold mt-2"><i class="icon-compass mr-1"></i> Hover over this
-                section to open the Radial Project Wheel</span>
             </p>
           </div>
         </div>
 
-      </div>
-
-      <!-- RADIAL PROJECT SELECTOR OVERLAY (INSIDE HERO SECTION) -->
-      <div class="gta-radial-modal" id="gta-radial-modal">
-        <div class="gta-radial-backdrop"></div>
-        <div class="gta-radial-container">
-
-          <!-- RADIAL RING CENTER PREVIEW NODE -->
-          <div class="radial-center-node" id="radial-center">
-            <div class="center-img-wrap">
-              <img src="images/architecture1.png" id="radial-center-img" alt="Selected Project">
-            </div>
-            <div class="center-info-wrap">
-              <span class="badge badge-pill badge-primary mb-1" id="radial-center-badge">Architecture</span>
-              <h4 class="font-weight-bold text-white mb-1" id="radial-center-title">Architectural Planning</h4>
-              <p class="text-light small mb-2" id="radial-center-desc">End-to-end structural layouts & floor plans.</p>
-              <span class="text-primary font-weight-bold small" id="radial-center-location">📍 Ranchi & Lohardaga</span>
+        <!-- BOTTOM CAPTION BAR FOR AUTOMATIC SLIDESHOW -->
+        <div class="row pb-2 align-items-center">
+          <div class="col-12">
+            <div class="hero-slideshow-caption-bar d-inline-flex align-items-center px-4 py-3 rounded-pill shadow-lg">
+              <span class="badge badge-pill badge-primary mr-3 px-3 py-2 text-uppercase font-weight-bold" id="hero-slide-badge">Architecture</span>
+              <div class="caption-text-wrap">
+                <h3 class="text-white font-weight-bold mb-0 text-truncate" id="hero-slide-title">Architectural Planning</h3>
+                <p class="text-light small mb-0 d-none d-md-block" id="hero-slide-desc">End-to-end structural layouts, floor plans, and spatial optimization.</p>
+              </div>
             </div>
           </div>
-
-          <!-- RADIAL ITEMS RING (8 NODES CALCULATED IN CIRCLE) -->
-          <div class="radial-nodes-ring" id="radial-nodes-ring">
-
-            <!-- NODE 0 -->
-            <div class="radial-node-item active" data-index="0" data-img="images/architecture1.png"
-              data-title="Architectural Planning" data-category="Architecture"
-              data-desc="End-to-end structural layouts, floor plans, and spatial optimization."
-              data-location="Ranchi & Lohardaga">
-              <div class="node-thumb"><img src="images/architecture1.png" alt="Thumb"></div>
-              <span class="node-tooltip">Architectural Planning</span>
-            </div>
-
-            <!-- NODE 1 -->
-            <div class="radial-node-item" data-index="1" data-img="images/3D rendering.png" data-title="3D Rendering"
-              data-category="3D Renders"
-              data-desc="Ultra-realistic exterior rendering depicting materials and lighting."
-              data-location="Commercial & Residential">
-              <div class="node-thumb"><img src="images/3D rendering.png" alt="Thumb"></div>
-              <span class="node-tooltip">3D Rendering</span>
-            </div>
-
-            <!-- NODE 2 -->
-            <div class="radial-node-item" data-index="2" data-img="images/muncipal.png"
-              data-title="Municipal Map Approval" data-category="Approvals"
-              data-desc="Technical floor plan compliance according to statutory standards."
-              data-location="Development Bodies">
-              <div class="node-thumb"><img src="images/muncipal.png" alt="Thumb"></div>
-              <span class="node-tooltip">Municipal Map Approval</span>
-            </div>
-
-            <!-- NODE 3 -->
-            <div class="radial-node-item" data-index="3" data-img="images/structural.png"
-              data-title="Structural Boundary Layout" data-category="Approvals"
-              data-desc="Durable perimeter layout planning and boundary wall engineering compliance."
-              data-location="Lohardaga">
-              <div class="node-thumb"><img src="images/structural.png" alt="Thumb"></div>
-              <span class="node-tooltip">Structural Boundary Layout</span>
-            </div>
-
-          </div>
-
-          <!-- RADIAL POINTER LINE -->
-          <div class="radial-pointer-line" id="radial-pointer"></div>
-
         </div>
+
       </div>
 
     </div>
@@ -466,114 +413,6 @@
               <h3 class="card-title-text"><a href="#" class="open-gallery-modal">3D Exterior Visualization</a></h3>
               <p class="card-desc-snippet text-muted small">Hyper-realistic exterior CGI rendering with sunlight
                 accuracy.</p>
-            </div>
-          </div>
-        </div>
-
-        <!-- ITEM 3 -->
-        <div class="col-lg-6 col-md-6 mb-4 fadeup-item gallery-card-wrapper" data-title="3D Architectural Rendering"
-          data-category="3D Render" data-img="images/3d2.png"
-          data-desc="High-resolution 3D perspective modeling highlighting materials, lighting, and facade detail."
-          data-location="Ranchi" data-year="2025">
-          <div class="media-02819 gallery-interactive-card">
-            <div class="card-img-container">
-              <span class="category-badge badge-3d">3D Render</span>
-              <a href="#" class="img-link open-gallery-modal">
-                <img src="images/3d2.png" alt="3D Architectural Rendering" class="img-fluid gallery-card-img">
-              </a>
-              <div class="card-action-overlay">
-                <button class="action-btn open-gallery-modal" title="Quick Preview"><i class="icon-eye"></i> Quick
-                  View</button>
-                <button class="action-btn btn-like-card" title="Like Project" data-likes="52"><i class="icon-heart"></i>
-                  <span class="like-counter">52</span></button>
-                <button class="action-btn btn-share-card" title="Share"><i class="icon-share"></i></button>
-              </div>
-            </div>
-            <div class="card-body-content">
-              <h3 class="card-title-text"><a href="#" class="open-gallery-modal">3D Architectural Rendering</a></h3>
-              <p class="card-desc-snippet text-muted small">Photorealistic 3D perspective visualization with accurate
-                lighting.</p>
-            </div>
-          </div>
-        </div>
-
-        <!-- ITEM 4 -->
-        <div class="col-lg-6 col-md-6 mb-4 fadeup-item gallery-card-wrapper" data-title="Statutory Map Approval Plan"
-          data-category="Approvals" data-img="images/maps1.png"
-          data-desc="Complete technical drawing package compliance according to municipal authority standards."
-          data-location="Municipal Bodies" data-year="2025">
-          <div class="media-02819 gallery-interactive-card">
-            <div class="card-img-container">
-              <span class="category-badge badge-maps">Approvals</span>
-              <a href="#" class="img-link open-gallery-modal">
-                <img src="images/maps1.png" alt="Map Approval" class="img-fluid gallery-card-img">
-              </a>
-              <div class="card-action-overlay">
-                <button class="action-btn open-gallery-modal" title="Quick Preview"><i class="icon-eye"></i> Quick
-                  View</button>
-                <button class="action-btn btn-like-card" title="Like Project" data-likes="41"><i class="icon-heart"></i>
-                  <span class="like-counter">41</span></button>
-                <button class="action-btn btn-share-card" title="Share"><i class="icon-share"></i></button>
-              </div>
-            </div>
-            <div class="card-body-content">
-              <h3 class="card-title-text"><a href="#" class="open-gallery-modal">Statutory Map Approval Plan</a></h3>
-              <p class="card-desc-snippet text-muted small">Municipal floor plan approvals, FAR verification & permit
-                sanction.</p>
-            </div>
-          </div>
-        </div>
-
-        <!-- ITEM 5 -->
-        <div class="col-lg-6 col-md-6 mb-4 fadeup-item gallery-card-wrapper"
-          data-title="Photorealistic Facade Elevation" data-category="3D Render" data-img="images/eleation.png"
-          data-desc="3D facade modeling presenting cladding materials, balconies, and exterior lighting accents."
-          data-location="Ranchi" data-year="2026">
-          <div class="media-02819 gallery-interactive-card">
-            <div class="card-img-container">
-              <span class="category-badge badge-3d">3D Render</span>
-              <a href="#" class="img-link open-gallery-modal">
-                <img src="images/eleation.png" alt="Facade Elevation" class="img-fluid gallery-card-img">
-              </a>
-              <div class="card-action-overlay">
-                <button class="action-btn open-gallery-modal" title="Quick Preview"><i class="icon-eye"></i> Quick
-                  View</button>
-                <button class="action-btn btn-like-card" title="Like Project" data-likes="65"><i class="icon-heart"></i>
-                  <span class="like-counter">65</span></button>
-                <button class="action-btn btn-share-card" title="Share"><i class="icon-share"></i></button>
-              </div>
-            </div>
-            <div class="card-body-content">
-              <h3 class="card-title-text"><a href="#" class="open-gallery-modal">Photorealistic Facade Elevation</a>
-              </h3>
-              <p class="card-desc-snippet text-muted small">Facade design visualization showing exact material textures.
-              </p>
-            </div>
-          </div>
-        </div>
-
-        <!-- ITEM 6 -->
-        <div class="col-lg-6 col-md-6 mb-4 fadeup-item gallery-card-wrapper" data-title="Concept Construction Blueprint"
-          data-category="Architecture" data-img="images/arch2.jpg"
-          data-desc="Comprehensive blueprint-to-build solution covering working drawings and site supervision."
-          data-location="Jharkhand" data-year="2025">
-          <div class="media-02819 gallery-interactive-card">
-            <div class="card-img-container">
-              <span class="category-badge badge-architecture">Architecture</span>
-              <a href="#" class="img-link open-gallery-modal">
-                <img src="images/arch2.jpg" alt="Concept Blueprint" class="img-fluid gallery-card-img">
-              </a>
-              <div class="card-action-overlay">
-                <button class="action-btn open-gallery-modal" title="Quick Preview"><i class="icon-eye"></i> Quick
-                  View</button>
-                <button class="action-btn btn-like-card" title="Like Project" data-likes="29"><i class="icon-heart"></i>
-                  <span class="like-counter">29</span></button>
-                <button class="action-btn btn-share-card" title="Share"><i class="icon-share"></i></button>
-              </div>
-            </div>
-            <div class="card-body-content">
-              <h3 class="card-title-text"><a href="#" class="open-gallery-modal">Concept Construction Blueprint</a></h3>
-              <p class="card-desc-snippet text-muted small">Turn-key construction blueprints and execution drawings.</p>
             </div>
           </div>
         </div>
@@ -705,6 +544,16 @@
       background: linear-gradient(180deg, rgba(15, 23, 42, 0.4) 0%, rgba(15, 23, 42, 0.85) 100%);
     }
 
+    .hero-slideshow-caption-bar {
+      background: rgba(15, 23, 42, 0.85);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 2px solid rgba(62, 100, 255, 0.6);
+      box-shadow: 0 12px 35px rgba(0, 0, 0, 0.45), 0 0 25px rgba(62, 100, 255, 0.35);
+      transition: all 0.5s ease;
+      max-width: 680px;
+    }
+
     .gta-trigger-box {
       position: relative;
       background: rgba(15, 23, 42, 0.75);
@@ -765,9 +614,8 @@
       transition: opacity 0.4s ease, transform 0.4s cubic-bezier(0.2, 1, 0.3, 1), visibility 0.4s ease;
     }
 
-    .gta-hero-wrapper:hover .gta-radial-modal,
-    .gta-radial-modal.active,
-    .gta-radial-modal:hover {
+    .gta-radial-modal.is-open,
+    .gta-radial-modal.active {
       opacity: 1;
       visibility: visible;
       pointer-events: auto;
@@ -1244,52 +1092,62 @@
   <script>
     document.addEventListener("DOMContentLoaded", function () {
 
-      // 1. RADIAL WHEEL LOGIC
-      const radialNodes = document.querySelectorAll(".radial-node-item");
-      const centerImg = document.getElementById("radial-center-img");
-      const centerTitle = document.getElementById("radial-center-title");
-      const centerBadge = document.getElementById("radial-center-badge");
-      const centerDesc = document.getElementById("radial-center-desc");
-      const centerLocation = document.getElementById("radial-center-location");
+      // 1. AUTOMATIC HERO BACKGROUND SLIDESHOW LOGIC
       const heroBg = document.getElementById("gta-hero-bg");
+      const slideTitle = document.getElementById("hero-slide-title");
+      const slideBadge = document.getElementById("hero-slide-badge");
+      const slideDesc = document.getElementById("hero-slide-desc");
 
-      // Calculate radial node positions in a circle
-      const totalNodes = radialNodes.length;
-      const isMobile = window.innerWidth <= 768;
-      const radius = isMobile ? 150 : 250;
-      const nodeHalfSize = isMobile ? 28 : 37;
-
-      radialNodes.forEach((node, i) => {
-        const angleDeg = (360 / totalNodes) * i - 90;
-        const angleRad = (angleDeg * Math.PI) / 180;
-        const x = radius * Math.cos(angleRad);
-        const y = radius * Math.sin(angleRad);
-
-        node.style.left = `calc(50% + ${x}px - ${nodeHalfSize}px)`;
-        node.style.top = `calc(50% + ${y}px - ${nodeHalfSize}px)`;
-
-        function activateNode(target) {
-          radialNodes.forEach(n => n.classList.remove("active"));
-          target.classList.add("active");
-
-          const img = target.getAttribute("data-img");
-          const title = target.getAttribute("data-title");
-          const category = target.getAttribute("data-category");
-          const desc = target.getAttribute("data-desc");
-          const location = target.getAttribute("data-location");
-
-          centerImg.src = img;
-          centerTitle.textContent = title;
-          centerBadge.textContent = category;
-          centerDesc.textContent = desc;
-          centerLocation.textContent = "📍 " + location;
-
-          heroBg.style.backgroundImage = `url('${encodeURI(img)}')`;
+      const heroSlides = [
+        {
+          img: "images/architecture1.png",
+          title: "Architectural Planning",
+          category: "Architecture",
+          desc: "End-to-end structural layouts, floor plans, and spatial optimization."
+        },
+        {
+          img: "images/3D rendering.png",
+          title: "3D Rendering",
+          category: "3D Renders",
+          desc: "Ultra-realistic exterior rendering depicting materials and lighting."
+        },
+        {
+          img: "images/muncipal.png",
+          title: "Municipal Map Approval",
+          category: "Approvals",
+          desc: "Technical floor plan compliance according to statutory standards."
+        },
+        {
+          img: "images/structural.png",
+          title: "Structural Boundary Layout",
+          category: "Approvals",
+          desc: "Durable perimeter layout planning and boundary wall engineering compliance."
         }
+      ];
 
-        node.addEventListener("mouseenter", function () { activateNode(this); });
-        node.addEventListener("click", function () { activateNode(this); });
-      });
+      let currentHeroIndex = 0;
+
+      function updateHeroSlide(index) {
+        if (!heroSlides || heroSlides.length === 0) return;
+        currentHeroIndex = index % heroSlides.length;
+        const slide = heroSlides[currentHeroIndex];
+
+        if (heroBg && slide.img) {
+          heroBg.style.backgroundImage = `url('${encodeURI(slide.img)}')`;
+        }
+        if (slideTitle) slideTitle.textContent = slide.title;
+        if (slideBadge) slideBadge.textContent = slide.category;
+        if (slideDesc) slideDesc.textContent = slide.desc;
+      }
+
+      // Automatically change background image & title every 2.5 seconds
+      setInterval(() => {
+        currentHeroIndex = (currentHeroIndex + 1) % heroSlides.length;
+        updateHeroSlide(currentHeroIndex);
+      }, 2500);
+
+      // Initialize first slide
+      updateHeroSlide(0);
 
       // 2. BEFORE & AFTER SLIDER INTERACTIVITY
       const baContainer = document.getElementById("before-after-container");
@@ -1441,7 +1299,7 @@
               </p>
               <cite>
                 <span class="text-black">Pushkar Kashyapi</span> —
-                <span class="text-muted">CEO and Co-Founder</span>
+                <span class="text-muted">Customer</span>
               </cite>
             </blockquote>
 
@@ -1453,7 +1311,7 @@
                 new company.</p>
               <cite>
                 <span class="text-black">Harsh Raj</span> —
-                <span class="text-muted">CEO and Co-Founder</span>
+                <span class="text-muted">Customer</span>
               </cite>
             </blockquote>
 
@@ -1465,7 +1323,7 @@
                 what we expected from a new firm.</p>
               <cite>
                 <span class="text-black">Abhinandan</span> —
-                <span class="text-muted">CEO and Co-Founder</span>
+                <span class="text-muted">Customer</span>
               </cite>
             </blockquote>
 
@@ -1880,14 +1738,12 @@
 
               <!-- Instagram Grid -->
               <div class="insta-light-grid">
-
-                <a href="#"><img src="/images/instagram1.png" alt=""></a>
-                <a href="#"><img src="/images/instagram2.png" alt=""></a>
-                <a href="#"><img src="/images/instagram3.png" alt=""></a>
-                <a href="#"><img src="/images/instagram4.png" alt=""></a>
-                <a href="#"><img src="/images/instagram5.png" alt=""></a>
-                <a href="#"><img src="/images/instagram6.png" alt=""></a>
-
+                <a href="#"><img src="images/instagram1.jpg" alt="Instagram 1"></a>
+                <a href="#"><img src="images/instagram2.jpg" alt="Instagram 2"></a>
+                <a href="#"><img src="images/instagram3.jpg" alt="Instagram 3"></a>
+                <a href="#"><img src="images/instagram4.jpg" alt="Instagram 4"></a>
+                <a href="#"><img src="images/instagram5.jpg" alt="Instagram 5"></a>
+                <a href="#"><img src="images/instagram6.jpg" alt="Instagram 6"></a>
               </div>
 
             </div>
@@ -1908,9 +1764,9 @@
 
               <div class="footer-social">
                 <span>Follow Us</span>
-                <a href="#"><i class="fab fa-facebook-f"></i></a>
-                <a href="#"><i class="fab fa-instagram"></i></a>
-                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="icon-facebook"></i></a>
+                <a href="#"><i class="icon-instagram"></i></a>
+                <a href="#"><i class="icon-youtube"></i></a>
               </div>
 
             </div>

@@ -414,6 +414,40 @@ jQuery(document).ready(function($) {
 	}
 	counter();
 
+	// INSTAGRAM FEED HOVER MAGNIFIER FEATURE (APPLIES GLOBALLY TO ALL PAGES)
+	var initInstaHoverMagnifier = function() {
+		if ($('#insta-hover-modal').length === 0) {
+			$('body').append(
+				'<div id="insta-hover-modal" class="insta-hover-modal">' +
+					'<div class="insta-hover-backdrop"></div>' +
+					'<div class="insta-hover-content">' +
+						'<img id="insta-hover-img" src="" alt="Enlarged Instagram Preview">' +
+						'<span class="insta-hover-caption"><i class="icon-instagram mr-1"></i> Instagram Preview</span>' +
+					'</div>' +
+				'</div>'
+			);
+		}
 
+		var $modal = $('#insta-hover-modal');
+		var $modalImg = $('#insta-hover-img');
+
+		$('body').on('mouseenter', '.insta-light-grid a, .insta-light-grid img', function(e) {
+			var $img = $(this).is('img') ? $(this) : $(this).find('img');
+			var src = $img.attr('src');
+			if (src) {
+				$modalImg.attr('src', src);
+				$modal.addClass('active');
+			}
+		});
+
+		$('body').on('mouseleave', '.insta-light-grid a, .insta-light-grid img', function() {
+			$modal.removeClass('active');
+		});
+
+		$('body').on('mouseenter', '#insta-hover-modal', function() {
+			$modal.removeClass('active');
+		});
+	};
+	initInstaHoverMagnifier();
 
 });

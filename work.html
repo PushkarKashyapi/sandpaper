@@ -277,12 +277,13 @@
 
         <div>
           <h1 class=" mb-3 text-black">Our Work</h1>
-          <p>We operate on a client-centric framework backed by quality assurance and professional standards.</p>
+          <p style="color: #000000;">We operate on a client-centric framework backed by quality assurance and
+            professional standards.</p>
         </div>
 
       </div>
 
-      <div class="ftco-cover-1" style="background-image: url('images/hero_1.jpg');"></div>
+      <div class="ftco-cover-1" style="background-image: url('images/hero1.png');"></div>
     </div>
 
 
@@ -365,7 +366,7 @@
               <div class="card-img-container">
                 <span class="category-badge badge-architecture">Architecture</span>
                 <a href="#" class="img-link open-preview-trigger">
-                  <img src="images/arch1.jpg" alt="Architectural Planning" class="img-fluid work-card-img">
+                  <img src="images/archi_planning.png" alt="Architectural Planning" class="img-fluid work-card-img">
                 </a>
                 <div class="card-action-overlay">
                   <button class="action-btn btn-quick-view open-preview-trigger" title="Quick Preview">
@@ -391,14 +392,22 @@
           <div class="col-lg-6 col-md-6 mb-4 fadeup-item work-card-wrapper" data-category="architecture"
             data-title="Concept-to-Construction Design"
             data-desc="Comprehensive blueprint-to-build solution covering initial sketches, working drawings, material selection, and field execution supervision."
-            data-img="images/arch2.jpg" data-location="Jharkhand Region" data-year="2025"
+            data-img="images/concept.png" data-location="Jharkhand Region" data-year="2025"
             data-scope="Full Concept & Supervision">
             <div class="media-02819 work-interactive-card">
-              <div class="card-img-container">
+              <div class="card-img-container position-relative overflow-hidden" style="background: #0f172a;">
                 <span class="category-badge badge-architecture">Architecture</span>
-                <a href="#" class="img-link open-preview-trigger">
-                  <img src="images/arch2.jpg" alt="Concept-to-Construction Design" class="img-fluid work-card-img">
+                <a href="#" class="img-link open-preview-trigger"
+                  style="position:relative; display:block; width:100%; height:100%;">
+                  <img src="images/concept.png" alt="Concept Design" class="img-fluid work-card-img" id="card2-slide-1"
+                    style="object-fit: contain !important; transition: opacity 0.8s ease;">
+                  <img src="images/construction.png" alt="Construction Execution" class="img-fluid work-card-img"
+                    id="card2-slide-2"
+                    style="position:absolute; top:0; left:0; width:100%; height:100%; object-fit: contain !important; opacity:0; transition: opacity 0.8s ease;">
                 </a>
+                <span class="card-slideshow-phase-badge" id="card2-phase-badge"
+                  style="position:absolute; bottom:12px; left:12px; z-index:5; background:rgba(15,23,42,0.85); color:#fff; font-size:11px; font-weight:700; padding:4px 12px; border-radius:16px; border:1px solid rgba(62,100,255,0.5); backdrop-filter:blur(6px); box-shadow:0 4px 12px rgba(0,0,0,0.3);">Phase
+                  1: Concept Blueprint</span>
                 <div class="card-action-overlay">
                   <button class="action-btn btn-quick-view open-preview-trigger" title="Quick Preview">
                     <i class="icon-eye"></i> Quick View
@@ -420,16 +429,17 @@
             </div>
           </div>
 
-          <!-- CARD 3: 3D Architectural Perspective -->
-          <div class="col-lg-6 col-md-6 mb-4 fadeup-item work-card-wrapper" data-category="3d"
-            data-title="3D Architectural Perspective"
-            data-desc="High-resolution 3D perspective modeling highlighting materials, lighting, and facade detail."
-            data-img="images/3d2.png" data-location="Ranchi" data-year="2025" data-scope="3D Perspective & CGI">
+          <!-- CARD 3: Legal Paperwork & Approvals -->
+          <div class="col-lg-6 col-md-6 mb-4 fadeup-item work-card-wrapper" data-category="maps"
+            data-title="Legal Paperwork & Approvals"
+            data-desc="Complete statutory documentation, municipal permit filings, land deed verification, and legal sanction packages for hassle-free construction clearance."
+            data-img="images/realmap.png" data-location="Ranchi & Jharkhand Region" data-year="2025"
+            data-scope="Legal Documentation & Sanctions">
             <div class="media-02819 work-interactive-card">
               <div class="card-img-container">
-                <span class="category-badge badge-3d">3D Render</span>
+                <span class="category-badge badge-maps">Approvals</span>
                 <a href="#" class="img-link open-preview-trigger">
-                  <img src="images/3d2.png" alt="3D Architectural Perspective" class="img-fluid work-card-img">
+                  <img src="images/legal.png  " alt="Legal Paperwork & Approvals" class="img-fluid work-card-img">
                 </a>
                 <div class="card-action-overlay">
                   <button class="action-btn btn-quick-view open-preview-trigger" title="Quick Preview">
@@ -444,10 +454,10 @@
                 </div>
               </div>
               <div class="card-body-content pt-3">
-                <h3 class="card-title-text"><a href="#" class="open-preview-trigger">3D Architectural Perspective</a>
+                <h3 class="card-title-text"><a href="#" class="open-preview-trigger">Legal Paperwork & Approvals</a>
                 </h3>
-                <p class="card-desc-snippet text-muted small">Photorealistic 3D perspective visualization with accurate
-                  lighting.</p>
+                <p class="card-desc-snippet text-muted small">Complete statutory documentation, land deed verification &
+                  municipal permit clearances.</p>
               </div>
             </div>
           </div>
@@ -462,7 +472,7 @@
               <div class="card-img-container">
                 <span class="category-badge badge-maps">Approvals</span>
                 <a href="#" class="img-link open-preview-trigger">
-                  <img src="images/maps2.jpg" alt="Structural Boundary Clearance" class="img-fluid work-card-img">
+                  <img src="images/structural.png" alt="Structural Boundary Clearance" class="img-fluid work-card-img">
                 </a>
                 <div class="card-action-overlay">
                   <button class="action-btn btn-quick-view open-preview-trigger" title="Quick Preview">
@@ -518,37 +528,6 @@
             </div>
           </div>
 
-          <!-- CARD 6: Photorealistic Elevations -->
-          <div class="col-lg-6 col-md-6 mb-4 fadeup-item work-card-wrapper" data-category="3d"
-            data-title="Photorealistic Elevations"
-            data-desc="Detailed 3D elevation modeling presenting facade textures, cladding choices, balcony designs, and landscaping accents before construction starts."
-            data-img="images/3d2.png" data-location="Ranchi" data-year="2026" data-scope="3D Elevation & Texturing">
-            <div class="media-02819 work-interactive-card">
-              <div class="card-img-container">
-                <span class="category-badge badge-3d">3D Renders</span>
-                <a href="#" class="img-link open-preview-trigger">
-                  <img src="images/3d2.png" alt="Photorealistic Elevations" class="img-fluid work-card-img">
-                </a>
-                <div class="card-action-overlay">
-                  <button class="action-btn btn-quick-view open-preview-trigger" title="Quick Preview">
-                    <i class="icon-eye"></i> Quick View
-                  </button>
-                  <button class="action-btn btn-like-card" title="Bookmark / Like" data-likes="50">
-                    <i class="icon-heart"></i> <span class="like-counter">50</span>
-                  </button>
-                  <button class="action-btn btn-share-card" title="Share Project">
-                    <i class="icon-share"></i>
-                  </button>
-                </div>
-              </div>
-              <div class="card-body-content pt-3">
-                <h3 class="card-title-text"><a href="#" class="open-preview-trigger">Photorealistic Elevations</a></h3>
-                <p class="card-desc-snippet text-muted small">Facade design visualization showing exact material
-                  textures & lighting.</p>
-              </div>
-            </div>
-          </div>
-
           <!-- CARD 7: Map Approval Services -->
           <div class="col-lg-6 col-md-6 mb-4 fadeup-item work-card-wrapper" data-category="maps"
             data-title="Map Approval Services"
@@ -559,7 +538,7 @@
               <div class="card-img-container">
                 <span class="category-badge badge-maps">Approvals</span>
                 <a href="#" class="img-link open-preview-trigger">
-                  <img src="images/maps1.png" alt="Map Approval Services" class="img-fluid work-card-img">
+                  <img src="images/map_approval.png" alt="Map Approval Services" class="img-fluid work-card-img">
                 </a>
                 <div class="card-action-overlay">
                   <button class="action-btn btn-quick-view open-preview-trigger" title="Quick Preview">
@@ -577,39 +556,6 @@
                 <h3 class="card-title-text"><a href="#" class="open-preview-trigger">Map Approval Services</a></h3>
                 <p class="card-desc-snippet text-muted small">Municipal floor plan approvals, FAR verification &
                   statutory compliance.</p>
-              </div>
-            </div>
-          </div>
-
-          <!-- CARD 8: Statutory Approval Services -->
-          <div class="col-lg-6 col-md-6 mb-4 fadeup-item work-card-wrapper" data-category="maps"
-            data-title="Statutory Approval Services"
-            data-desc="Comprehensive legal and municipal building permit processing, environmental compliance check, and boundary verification."
-            data-img="images/maps2.jpg" data-location="Jharkhand State" data-year="2025"
-            data-scope="Legal & Permit Approvals">
-            <div class="media-02819 work-interactive-card">
-              <div class="card-img-container">
-                <span class="category-badge badge-maps">Approvals</span>
-                <a href="#" class="img-link open-preview-trigger">
-                  <img src="images/maps2.jpg" alt="Statutory Approval Services" class="img-fluid work-card-img">
-                </a>
-                <div class="card-action-overlay">
-                  <button class="action-btn btn-quick-view open-preview-trigger" title="Quick Preview">
-                    <i class="icon-eye"></i> Quick View
-                  </button>
-                  <button class="action-btn btn-like-card" title="Bookmark / Like" data-likes="37">
-                    <i class="icon-heart"></i> <span class="like-counter">37</span>
-                  </button>
-                  <button class="action-btn btn-share-card" title="Share Project">
-                    <i class="icon-share"></i>
-                  </button>
-                </div>
-              </div>
-              <div class="card-body-content pt-3">
-                <h3 class="card-title-text"><a href="#" class="open-preview-trigger">Statutory Approval Services</a>
-                </h3>
-                <p class="card-desc-snippet text-muted small">Full permit clearance, site boundary verification, and
-                  legal documentation.</p>
               </div>
             </div>
           </div>
@@ -1372,7 +1318,7 @@
               <p>Despite being a new company, Sand N Paper provided excellent service and exceeded our expectations.</p>
               <cite>
                 <span class="text-black">Pushkar Kashyapi</span> —
-                <span class="text-muted">CEO and Co-Founder</span>
+                <span class="text-muted">Customer</span>
               </cite>
             </blockquote>
 
@@ -1384,7 +1330,7 @@
                 company.</p>
               <cite>
                 <span class="text-black">Harsh Raj</span> —
-                <span class="text-muted">CEO and Co-Founder</span>
+                <span class="text-muted">Customer</span>
               </cite>
             </blockquote>
 
@@ -1396,7 +1342,7 @@
                 we expected from a new firm.</p>
               <cite>
                 <span class="text-black">Abhinandan</span> —
-                <span class="text-muted">CEO and Co-Founder</span>
+                <span class="text-muted">Customer</span>
               </cite>
             </blockquote>
 
@@ -1441,6 +1387,30 @@
       );
 
       easeItems.forEach(item => observer.observe(item));
+
+      // CARD 2 AUTOMATIC SLIDESHOW (CONCEPT vs CONSTRUCTION)
+      const c2Slide1 = document.getElementById("card2-slide-1");
+      const c2Slide2 = document.getElementById("card2-slide-2");
+      const c2Badge = document.getElementById("card2-phase-badge");
+      const card2Wrapper = document.querySelector('[data-title="Concept-to-Construction Design"]');
+
+      if (c2Slide1 && c2Slide2) {
+        let isConcept = true;
+        setInterval(() => {
+          if (isConcept) {
+            c2Slide1.style.opacity = "0";
+            c2Slide2.style.opacity = "1";
+            if (c2Badge) c2Badge.textContent = "Phase 2: Construction Execution";
+            if (card2Wrapper) card2Wrapper.setAttribute("data-img", "images/construction.png");
+          } else {
+            c2Slide2.style.opacity = "0";
+            c2Slide1.style.opacity = "1";
+            if (c2Badge) c2Badge.textContent = "Phase 1: Concept Blueprint";
+            if (card2Wrapper) card2Wrapper.setAttribute("data-img", "images/concept.png");
+          }
+          isConcept = !isConcept;
+        }, 2200);
+      }
     });
   </script>
 
@@ -1811,14 +1781,12 @@
 
               <!-- Instagram Grid -->
               <div class="insta-light-grid">
-
-                <a href="#"><img src="/images/instagram1.png" alt=""></a>
-                <a href="#"><img src="/images/instagram2.png" alt=""></a>
-                <a href="#"><img src="/images/instagram3.png" alt=""></a>
-                <a href="#"><img src="/images/instagram4.png" alt=""></a>
-                <a href="#"><img src="/images/instagram5.png" alt=""></a>
-                <a href="#"><img src="/images/instagram6.png" alt=""></a>
-
+                <a href="#"><img src="images/instagram1.jpg" alt="Instagram 1"></a>
+                <a href="#"><img src="images/instagram2.jpg" alt="Instagram 2"></a>
+                <a href="#"><img src="images/instagram3.jpg" alt="Instagram 3"></a>
+                <a href="#"><img src="images/instagram4.jpg" alt="Instagram 4"></a>
+                <a href="#"><img src="images/instagram5.jpg" alt="Instagram 5"></a>
+                <a href="#"><img src="images/instagram6.jpg" alt="Instagram 6"></a>
               </div>
 
             </div>
@@ -1839,9 +1807,9 @@
 
               <div class="footer-social">
                 <span>Follow Us</span>
-                <a href="#"><i class="fab fa-facebook-f"></i></a>
-                <a href="#"><i class="fab fa-instagram"></i></a>
-                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="icon-facebook"></i></a>
+                <a href="#"><i class="icon-instagram"></i></a>
+                <a href="#"><i class="icon-youtube"></i></a>
               </div>
 
             </div>
